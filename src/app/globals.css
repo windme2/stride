@@ -1,26 +1,105 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-bone: #f4f2ee;
+  --color-sand: #e8e4dc;
+  --color-stone: #8a857c;
+  --color-ink: #121212;
+  --color-coal: #1c1b1a;
+  --color-ember: #c2532b;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-anton), "Arial Narrow", sans-serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-spin-slow: spin 14s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-bone);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-bone);
+  }
 }
+
+/* iOS Safari zooms into inputs smaller than 16px — keep form text at 16px on phones. */
+@media (max-width: 639px) {
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+
+@utility eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-stone);
+}
+
+@utility container-x {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3.5rem);
+}
+
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--outline, var(--color-ink));
+}
+
+/* RollingPrice: odometer roll-in after a currency switch (fill "backwards" so
+   later same-currency changes fall back to the transform transition). */
+@keyframes price-roll {
+  from {
+    transform: translateY(0);
+  }
+}
+@keyframes price-fade {
+  from {
+    opacity: 0;
+    transform: translateY(-40%);
+  }
+}
+.price-roll {
+  animation: price-roll 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.price-fade {
+  animation: price-fade 0.4s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .price-roll,
+  .price-fade,
+  .animate-marquee,
+  .animate-spin-slow {
+    animation: none;
+  }
+}
+
