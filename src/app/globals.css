@@ -48,6 +48,17 @@
   }
 }
 
+/*
+ * Grid items default to min-width:auto, so a single-column grid on a phone
+ * grows to fit any content that can't shrink (an email input's default width,
+ * a row of buttons) and the card clips it. Letting items shrink keeps every
+ * collapsed grid exactly as wide as its container. Zero specificity, so any
+ * explicit min-width still wins.
+ */
+:where(.grid) > * {
+  min-width: 0;
+}
+
 @utility font-display {
   font-family: var(--font-display);
   font-weight: 400;

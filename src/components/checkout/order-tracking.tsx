@@ -70,7 +70,7 @@ export function OrderTracking() {
             placeholder="STR-XXXXXXXX"
             aria-invalid={missing || undefined}
             aria-describedby="track-hint"
-            className="min-w-0 flex-1 rounded-full border border-ink/15 bg-white/70 px-5 py-3.5 text-sm uppercase outline-none placeholder:normal-case focus:border-ink aria-[invalid=true]:border-ember"
+            className="w-full min-w-0 flex-1 rounded-full border border-ink/15 bg-white/70 px-5 py-3.5 text-sm uppercase outline-none placeholder:normal-case focus:border-ink aria-[invalid=true]:border-ember"
           />
           <button className={buttonClass.primary + " py-3.5"}>{t.tracking.find}</button>
         </div>

@@ -350,7 +350,7 @@ export const copy = {
     newsletterBody:
       "Early access to drops, members-only offers and stories from the culture. No spam — unsubscribe anytime.",
     subscribe: "Subscribe",
-    enterEmail: "Enter your email",
+    enterEmail: "Your email",
     consent: ["I agree to receive marketing emails from Stride. See our", "privacy policy"],
     consentError: "Please tick the box to agree to receive emails.",
     subscribedAs: (e: string) => `You’re subscribed as ${e}`,

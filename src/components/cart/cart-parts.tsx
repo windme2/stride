@@ -118,7 +118,7 @@ export function PromoForm() {
           placeholder={t.cart.promo}
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? "promo-err" : undefined}
-          className="min-w-0 flex-1 rounded-full border border-ink/15 bg-white/70 px-4 py-2.5 text-sm uppercase outline-none placeholder:normal-case focus:border-ink"
+          className="w-full min-w-0 flex-1 rounded-full border border-ink/15 bg-white/70 px-4 py-2.5 text-sm uppercase outline-none placeholder:normal-case focus:border-ink"
         />
         <button className="rounded-full border border-ink px-5 text-sm font-semibold transition-colors hover:bg-ink hover:text-bone">
           {t.cart.apply}

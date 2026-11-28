@@ -75,11 +75,11 @@ export function Newsletter() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder={t.home.enterEmail}
-                  className="min-w-0 flex-1 bg-transparent px-5 text-ink outline-none placeholder:text-ink/40"
+                  className="w-full min-w-0 flex-1 bg-transparent px-3 text-ink outline-none placeholder:text-ink/40 sm:px-5"
                 />
                 <motion.button
                   whileTap={{ scale: 0.95 }}
-                  className="inline-flex shrink-0 items-center gap-2 rounded-full bg-ink px-6 py-4 text-sm font-semibold transition-colors hover:bg-coal"
+                  className="inline-flex shrink-0 items-center gap-2 rounded-full bg-ink px-5 py-3.5 text-sm font-semibold transition-colors hover:bg-coal sm:px-6 sm:py-4"
                 >
                   {t.home.subscribe}
                 </motion.button>
