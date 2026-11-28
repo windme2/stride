@@ -33,7 +33,7 @@ export function WishlistButton({
         onClick={onClick}
         aria-pressed={wished}
         aria-label={wished ? t.product.remove : t.product.save}
-        className={`grid size-14 shrink-0 place-items-center rounded-full border transition-colors ${
+        className={`grid size-12 shrink-0 place-items-center rounded-full border transition-colors sm:size-14 ${
           wished ? "border-ember bg-ember text-bone" : "border-ink/15 hover:border-ink"
         }`}
       >

@@ -175,9 +175,9 @@ export function ProductPurchase({
         <motion.button
           whileTap={{ scale: 0.97 }}
           onClick={add}
-          className="inline-flex min-w-0 flex-1 items-center justify-center gap-2 rounded-full bg-ink px-5 py-4 text-sm font-semibold whitespace-nowrap text-bone transition-colors hover:bg-ember sm:px-8"
+          className="inline-flex min-w-0 flex-1 items-center justify-center gap-2 rounded-full bg-ink px-4 py-4 text-sm font-semibold whitespace-nowrap text-bone transition-colors hover:bg-ember sm:px-8"
         >
-          <Bag width={18} height={18} /> {t.product.addToBag}
+          <Bag width={18} height={18} className="shrink-0 max-[359px]:hidden" /> {t.product.addToBag}
         </motion.button>
         <WishlistButton slug={p.slug} variant="outline" />
       </div>
@@ -277,7 +277,7 @@ function RestockPanel({ slug, size }: { slug: string; size: string }) {
                 value={value}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder={t.drop.yourEmail}
-                className="min-w-0 flex-1 rounded-full border border-ink/15 bg-white/80 px-4 py-2.5 outline-none focus:border-ink"
+                className="w-full min-w-0 flex-1 rounded-full border border-ink/15 bg-white/80 px-4 py-2.5 outline-none focus:border-ink"
               />
               <button className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-ink px-4 py-2.5 font-semibold text-bone transition-colors hover:bg-ember">
                 <Bell width={14} height={14} /> {t.restock.notify}
