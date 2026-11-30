@@ -42,13 +42,18 @@ export async function Collections() {
                 {t.common.styles(countInCategory(c.category))}
               </div>
               <div className="absolute inset-x-5 bottom-5 flex items-end justify-between gap-3 text-bone">
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-bone/70">{c.subtitle}</p>
-                  <h3 className={`font-display mt-1 uppercase ${i === 0 ? "text-5xl md:text-6xl" : "text-3xl"}`}>
+                  <h3 className={`font-display mt-1 uppercase ${i === 0 ? "text-5xl md:text-6xl" : "text-3xl md:max-lg:text-2xl"}`}>
                     {t.categories[c.category]}
                   </h3>
                 </div>
-                <span className="grid size-11 shrink-0 place-items-center rounded-full bg-bone text-ink transition-all duration-500 group-hover:rotate-45 group-hover:bg-ember group-hover:text-bone">
+                <span
+                  className={`grid size-11 shrink-0 place-items-center rounded-full bg-bone text-ink transition-all duration-500 group-hover:rotate-45 group-hover:bg-ember group-hover:text-bone ${
+                    // The four single tiles are too narrow for title + arrow on tablets.
+                    i >= 1 && i <= 4 ? "md:max-lg:hidden" : ""
+                  }`}
+                >
                   <ArrowUpRight width={18} height={18} />
                 </span>
               </div>

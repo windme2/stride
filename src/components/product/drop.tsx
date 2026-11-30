@@ -45,10 +45,10 @@ export function Countdown({ tone = "dark" }: { tone?: "dark" | "light" }) {
       ? "border-bone/15 bg-bone/5 backdrop-blur-md"
       : "border-ink/10 bg-white/60";
   return (
-    <div className="flex gap-3" role="timer" aria-label={t.drop.timer}>
+    <div className="flex max-w-sm gap-2 sm:gap-3" role="timer" aria-label={t.drop.timer}>
       {t.drop.units.map((label, i) => (
-        <div key={label} className={`w-[4.5rem] rounded-2xl border py-3 text-center md:w-20 ${box}`}>
-          <p className="font-display text-3xl tabular-nums md:text-4xl">{values[i]}</p>
+        <div key={label} className={`min-w-0 flex-1 rounded-2xl border py-3 text-center sm:max-w-20 ${box}`}>
+          <p className="font-display text-[clamp(1.5rem,8vw,1.875rem)] tabular-nums md:text-4xl">{values[i]}</p>
           <p
             className={`mt-1 text-[10px] tracking-widest uppercase ${
               tone === "dark" ? "text-bone/60" : "text-ink/50"
@@ -103,7 +103,7 @@ export function NotifyForm({ slug, tone = "dark" }: { slug: string; tone?: "dark
           value={value}
           onChange={(e) => setEmail(e.target.value)}
           placeholder={t.drop.yourEmail}
-          className="min-w-0 flex-1 bg-transparent px-4 text-sm text-ink outline-none placeholder:text-ink/40"
+          className="w-full min-w-0 flex-1 bg-transparent px-3 text-sm text-ink outline-none placeholder:text-ink/40 sm:px-4"
         />
         <button className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-ink py-3 pr-3 pl-5 text-sm font-semibold text-bone transition-colors hover:bg-ember">
           {t.drop.notify}

@@ -17,7 +17,7 @@ export function Quantity({
   label?: string;
   size?: "sm" | "md";
 }) {
-  const btn = size === "sm" ? "size-8" : "size-11";
+  const btn = size === "sm" ? "size-8" : "size-10 sm:size-11";
   return (
     <div
       role="group"

@@ -11,12 +11,16 @@ export function Footer() {
     <footer className="overflow-hidden bg-ink pt-20 text-bone">
       <div className="container-x">
         <div className="grid gap-12 border-b border-bone/10 pb-16 md:grid-cols-12">
-          {/* Phones: logo left, contact + socials right, blurb below. md+: one stacked column. */}
-          <div className="grid grid-cols-[1fr_auto] items-start gap-x-6 md:col-span-5 md:grid-cols-1">
-            <p className="font-display text-4xl">
+          {/* Phones: logo on top, then blurb left with socials + contact right on the same row.
+              md+: one stacked column (logo, blurb, contact, socials). */}
+          <div className="grid grid-cols-[1fr_auto] items-start gap-x-5 md:col-span-5 md:grid-cols-1">
+            <p className="col-span-2 font-display text-4xl md:col-span-1">
               STRIDE<span className="text-ember">.</span>
             </p>
-            <div className="flex flex-col items-end gap-3 text-right md:order-3 md:mt-6 md:items-start md:gap-8 md:text-left">
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-bone/60 md:mt-4">
+              {t.meta.description} {t.footer.blurb}
+            </p>
+            <div className="mt-5 flex flex-col items-end gap-3 text-right md:mt-6 md:items-start md:gap-8 md:text-left">
               <div className="flex gap-1.5 md:order-2 md:gap-2">
                 {socials.map((s) => {
                   const Icon = socialIcons[s.icon];
@@ -42,9 +46,6 @@ export function Footer() {
                 </a>
               </address>
             </div>
-            <p className="col-span-2 mt-5 max-w-xs text-sm leading-relaxed text-bone/60 md:order-2 md:col-span-1 md:mt-4">
-              {t.meta.description} {t.footer.blurb}
-            </p>
           </div>
           {/* Link groups: three side-by-side columns from phones up, so the footer stays short. */}
           <div className="grid grid-cols-3 gap-x-4 gap-y-10 md:col-span-7 md:gap-x-8">

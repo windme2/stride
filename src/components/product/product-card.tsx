@@ -124,7 +124,7 @@ export function ProductCard({
                           key={s}
                           disabled={out}
                           onClick={() => add(s)}
-                          aria-label={`US ${s}${out ? ` — ${t.product.soldOut}` : ""}`}
+                          aria-label={`US ${s}${out ? `, ${t.product.soldOut}` : ""}`}
                           className="rounded-lg py-1.5 text-xs font-semibold transition-colors hover:bg-ink hover:text-bone disabled:cursor-not-allowed disabled:text-ink/25 disabled:line-through disabled:hover:bg-transparent"
                         >
                           {s}
@@ -158,7 +158,7 @@ export function ProductCard({
           <p className="truncate text-[11px] tracking-wider text-ink/45 uppercase">
             {p.brand} · {t.categories[p.category]}
           </p>
-          <h3 className="mt-1 truncate font-semibold">
+          <h3 className="mt-1 line-clamp-2 font-semibold md:line-clamp-1">
             <Link href={href} className="hover:text-ember">
               {p.name}
             </Link>

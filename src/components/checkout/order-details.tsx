@@ -157,7 +157,7 @@ export function OrderConfirmation() {
         <div className="flex items-center gap-3 text-sm">
           <Package className="text-ember" />
           <span>
-            <b>{t.order.processing}</b> — {t.order.processingNote}
+            <b>{t.order.processing}</b>: {t.order.processingNote}
           </span>
         </div>
         <OrderMeta order={order} />
