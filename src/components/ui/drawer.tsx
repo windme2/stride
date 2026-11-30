@@ -17,6 +17,7 @@ export function Drawer({
   onClose,
   title,
   side = "right",
+  hideTitle = false,
   children,
   footer,
 }: {
@@ -24,6 +25,8 @@ export function Drawer({
   onClose: () => void;
   title: string;
   side?: "left" | "right";
+  /** Keep the title as the dialog's accessible name but don't show it. */
+  hideTitle?: boolean;
   children: ReactNode;
   footer?: ReactNode;
 }) {
@@ -75,8 +78,14 @@ export function Drawer({
               side === "right" ? "right-0" : "left-0"
             }`}
           >
-            <div className="flex items-center justify-between border-b border-ink/10 px-6 py-5">
-              <p className="font-display text-2xl uppercase">{title}</p>
+            <div
+              className={
+                hideTitle
+                  ? "flex h-16 shrink-0 items-center justify-end px-4"
+                  : "flex items-center justify-between border-b border-ink/10 px-6 py-5"
+              }
+            >
+              {!hideTitle && <p className="font-display text-2xl uppercase">{title}</p>}
               <button
                 onClick={onClose}
                 aria-label={t.common.close}

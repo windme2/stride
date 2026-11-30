@@ -13,7 +13,7 @@ export const metadata: Metadata = { title: t.about.metaTitle, description: t.abo
 
 const timeline = [
   { year: "2019", text: "Stride opens as a 20 m² shop in Bangna with 40 pairs on the wall." },
-  { year: "2021", text: "Our in-house authentication team launches — every pair inspected by hand." },
+  { year: "2021", text: "Our in-house authentication team launches. Every pair inspected by hand." },
   { year: "2023", text: "Online store goes live, shipping across Thailand and Southeast Asia." },
   { year: "2026", text: "Weekly Friday drops, 60+ shipping countries and 120K pairs delivered." },
 ] as const;

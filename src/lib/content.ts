@@ -69,16 +69,16 @@ export const articles: Article[] = [
     date: "2026-11-18",
     tag: "Running",
     title: "Your first 10K: picking a shoe that goes the distance",
-    excerpt: "Cushioning, drop and fit — the three things that matter most when you're stepping up from 5K.",
+    excerpt: "Cushioning, drop and fit: the three things that matter most when you're stepping up from 5K.",
     image: "/images/journal-run.jpg",
     readMinutes: 5,
     relatedCategory: "Running",
     body: [
         "Moving from 5K to 10K is the point where your shoes stop being an afterthought. Twice the distance means twice the impacts, and small fit problems start to show up as blisters and sore arches.",
         "Start with cushioning. For most new distance runners a medium-to-high stack of foam is the forgiving choice: it spreads the load and keeps your legs fresher in the second half.",
-        "Next, look at drop — the height difference between heel and toe. A drop of 6–10 mm suits most runners who land on their heel or midfoot.",
+        "Next, look at drop, the height difference between heel and toe. A drop of 6–10 mm suits most runners who land on their heel or midfoot.",
         "Finally, fit. Leave a thumb's width between your longest toe and the end of the shoe, because feet swell over longer runs.",
-        "Visit us in store or use the size guide online — and remember that every pair is covered by our 30-day returns, even if you've taken it for a test run.",
+        "Visit us in store or use the size guide online, and remember that every pair is covered by our 30-day returns, even if you've taken it for a test run.",
       ],
   },
   {
@@ -91,7 +91,7 @@ export const articles: Article[] = [
     readMinutes: 4,
     relatedCategory: "Training",
     body: [
-        "Soft foam is brilliant for running because it absorbs impact. Under a heavy barbell, that same squish becomes a wobble — energy that should go into the lift is lost into the midsole.",
+        "Soft foam is brilliant for running because it absorbs impact. Under a heavy barbell, that same squish becomes a wobble. Energy that should go into the lift is lost into the midsole.",
         "Flat, firm soles keep you closer to the floor and give you a stable platform. That's why classic court shoes with thin rubber cupsoles are a gym favourite.",
         "If you do a mix of conditioning and lifting, look for a cross-trainer with a firm heel and a little forefoot flexibility.",
         "Whatever you choose, a snug heel matters. Your foot should never slide inside the shoe when you push through the floor.",
@@ -102,14 +102,14 @@ export const articles: Article[] = [
     date: "2026-10-27",
     tag: "Style Guide",
     title: "Why the high-top never really left",
-    excerpt: "From the court to the stage to the street — a short history of the silhouette that keeps coming back.",
+    excerpt: "From the court to the stage to the street: a short history of the silhouette that keeps coming back.",
     image: "/images/journal-chuck.jpg",
     readMinutes: 6,
     relatedCategory: "Skate",
     body: [
         "The high-top was born out of necessity. Early basketball players wanted ankle support, and canvas uppers that rose above the joint were the best technology of the time.",
         "By the '70s and '80s the silhouette had jumped from the court to the stage. Musicians and skaters adopted it for the same reasons athletes had: it was durable, cheap and it looked good worn hard.",
-        "Today the high-top sits comfortably in both worlds — performance on the court, a wardrobe staple everywhere else.",
+        "Today the high-top sits comfortably in both worlds: performance on the court, a wardrobe staple everywhere else.",
         "How to wear it now: keep trousers cropped or cuffed so the collar shows, and let the shoe be the loudest thing in the outfit.",
       ],
   },
@@ -155,7 +155,7 @@ export const helpPages: HelpPage[] = [
   {
     slug: "shipping",
     title: "Shipping",
-    intro: "Fast, tracked delivery on every order — free in Thailand over {free}.",
+    intro: "Fast, tracked delivery on every order, free in Thailand over {free}.",
     sections: [
       { heading: "Standard delivery", body: "1–3 business days within Thailand. Free on orders over {free}, otherwise {standard}." },
       { heading: "Express delivery", body: "Next business day for orders placed before 2 pm (GMT+7). {express} flat rate." },
@@ -168,7 +168,7 @@ export const helpPages: HelpPage[] = [
     title: "Returns",
     intro: "30 days to change your mind. Wear-tested pairs are welcome.",
     sections: [
-      { heading: "How to return", body: "Go to your account, choose the order and select \"Return items\". Drop the parcel at any partner courier point — the label is free." },
+      { heading: "How to return", body: "Go to your account, choose the order and select \"Return items\". Drop the parcel at any partner courier point. The label is free." },
       { heading: "Conditions", body: "Shoes should be clean and returned in the original box with all tags and the authenticity card." },
       { heading: "Refunds", body: "Refunds are issued to your original payment method within 5 business days of the return arriving." },
     ],
@@ -179,7 +179,7 @@ export const helpPages: HelpPage[] = [
     intro: "We collect only what we need to deliver your order and never sell your data.",
     sections: [
       { heading: "What we collect", body: "Your name, contact details and shipping address to fulfil orders; and, only if you opt in, your email address for marketing." },
-      { heading: "How we use it", body: "To process orders, provide customer support and — with your consent — send you news about drops and offers." },
+      { heading: "How we use it", body: "To process orders, provide customer support and, with your consent, send you news about drops and offers." },
       { heading: "Your rights", body: "Under the Thai PDPA you may request access to, correction of, or deletion of your personal data by contacting hello@stride.co." },
     ],
   },

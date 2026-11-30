@@ -13,13 +13,11 @@ const manrope = Manrope({ variable: "--font-body", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `STRIDE — ${t.meta.tagline}`, template: "%s · STRIDE" },
+  title: { default: `STRIDE | ${t.meta.tagline}`, template: "%s · STRIDE" },
   description: t.meta.description,
   openGraph: {
     type: "website",
     siteName: "STRIDE",
-    title: `STRIDE — ${t.meta.tagline}`,
-    description: t.meta.description,
     images: [{ url: "/images/hero-street.jpg", alt: "STRIDE sneakers" }],
   },
   twitter: { card: "summary_large_image" },

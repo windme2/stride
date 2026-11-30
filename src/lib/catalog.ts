@@ -87,7 +87,7 @@ export const products: Product[] = [
     slug: "kinetic-teal", name: "Kinetic Teal", brand: "Northway", category: "Lifestyle",
     price: 4390, image: "/images/p-ksw-teal.jpg", colors: [c("Deep Teal", "#0f766e"), c("Tangerine", "#fb923c"), c("White", "#f5f5f4")],
     tag: "New", rating: 4.6, reviewCount: 64, addedAt: "2026-11-05", soldOut: ["12"],
-    desc: "Bold colour blocking on a lightweight runner silhouette. Teal, tangerine and white — made to be seen.",
+    desc: "Bold colour blocking on a lightweight runner silhouette. Teal, tangerine and white, made to be seen.",
     det: [
       "Synthetic and mesh upper",
       "EVA midsole",
@@ -290,7 +290,7 @@ export const products: Product[] = [
     slug: "air-varsity-90", name: "Air Varsity 90", brand: "Heritage", category: "Running",
     price: 5290, image: "/images/p-air-varsity-90.jpg", colors: [c("Navy / Maize", "#1e3a8a"), c("White", "#f5f5f4")],
     rating: 4.7, reviewCount: 133, addedAt: "2026-10-14",
-    desc: "The ’90s runner in navy and maize — layered leather, mesh and a visible air unit in the heel.",
+    desc: "The ’90s runner in navy and maize, with layered leather, mesh and a visible air unit in the heel.",
     det: [
       "Leather, mesh and suede upper",
       "Visible heel air unit",
@@ -358,7 +358,7 @@ export const products: Product[] = [
     slug: "retro-high-shattered", name: "Retro High Shattered", brand: "Courtside", category: "Basketball",
     price: 6290, image: "/images/cat-lifestyle.jpg", colors: [c("Starfish / Black", "#ea580c")],
     tag: "Limited", rating: 4.9, reviewCount: 176, addedAt: "2026-10-02", soldOut: ["9", "10"],
-    desc: "Bold orange and black on premium leather — inspired by the night the backboard broke.",
+    desc: "Bold orange and black on premium leather, inspired by the night the backboard broke.",
     det: [
       "Premium tumbled leather",
       "High-cut collar",
@@ -370,7 +370,7 @@ export const products: Product[] = [
     slug: "retro-high-royal", name: "Retro High Royal", brand: "Courtside", category: "Basketball",
     price: 6590, image: "/images/p-retro-high-royal.jpg", colors: [c("Royal / Black", "#1d4ed8")],
     tag: "Limited", rating: 4.9, reviewCount: 401, addedAt: "2026-09-30", soldOut: ["8", "10.5"],
-    desc: "Royal blue and black on a crisp white base — the high-top classic in one of its most wanted colourways.",
+    desc: "Royal blue and black on a crisp white base. The high-top classic in one of its most wanted colourways.",
     det: [
       "Premium leather upper",
       "Encapsulated heel cushioning",
@@ -496,7 +496,7 @@ export const products: Product[] = [
     slug: "canvas-hi-split", name: "Canvas Hi Split", brand: "Heritage", category: "Skate",
     price: 2690, image: "/images/journal-chuck.jpg", colors: [c("Red / Black", "#dc2626")],
     tag: "New", rating: 4.6, reviewCount: 45, addedAt: "2026-11-10",
-    desc: "Half red, half black — a split-colour take on the canvas high-top with a cream foxing stripe.",
+    desc: "Half red, half black: a split-colour take on the canvas high-top with a cream foxing stripe.",
     det: [
       "Split canvas upper",
       "Cream foxing stripe",
@@ -590,7 +590,7 @@ export const products: Product[] = [
     slug: "classic-low-utility", name: "Classic Low Utility", brand: "Heritage", category: "Outdoor",
     price: 4890, image: "/images/hero-af1-black.jpg", colors: [c("Triple Black", "#111111")],
     rating: 4.8, reviewCount: 298, addedAt: "2026-07-07", soldOut: ["6"],
-    desc: "Triple black with utility details — toggle lacing, webbing pull tabs and a tougher leather that shrugs off city wear.",
+    desc: "Triple black with utility details: toggle lacing, webbing pull tabs and a tougher leather that shrugs off city wear.",
     det: [
       "Water-resistant leather upper",
       "Toggle lace lock",
@@ -612,7 +612,7 @@ export const products: Product[] = [
     slug: "field-high-olive", name: "Field High Olive", brand: "Heritage", category: "Outdoor",
     price: 5490, image: "/images/p-field-high-olive.jpg", colors: [c("Olive", "#3f6212"), c("Gum", "#a16207")],
     rating: 4.7, reviewCount: 89, addedAt: "2026-10-05",
-    desc: "A high-top built for wet streets — water-resistant olive leather, a gum outsole and a padded collar.",
+    desc: "A high-top built for wet streets, with water-resistant olive leather, a gum outsole and a padded collar.",
     det: [
       "Water-resistant leather upper",
       "Gum rubber outsole",

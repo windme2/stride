@@ -124,7 +124,7 @@ export function ProductCard({
                           key={s}
                           disabled={out}
                           onClick={() => add(s)}
-                          aria-label={`US ${s}${out ? ` — ${t.product.soldOut}` : ""}`}
+                          aria-label={`US ${s}${out ? `, ${t.product.soldOut}` : ""}`}
                           className="rounded-lg py-1.5 text-xs font-semibold transition-colors hover:bg-ink hover:text-bone disabled:cursor-not-allowed disabled:text-ink/25 disabled:line-through disabled:hover:bg-transparent"
                         >
                           {s}

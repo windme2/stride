@@ -109,8 +109,8 @@ export function Navbar() {
         </div>
       </motion.header>
 
-      <Drawer open={menuOpen} onClose={closeMenu} title={t.nav.menu} side="left">
-        <ul className="flex flex-col px-6 py-6">
+      <Drawer open={menuOpen} onClose={closeMenu} title={t.nav.menu} side="left" hideTitle>
+        <ul className="flex flex-col px-6 pt-2 pb-6">
           {mainNav.map((l) => (
             <li key={l.key}>
               <Link
@@ -124,13 +124,13 @@ export function Navbar() {
           ))}
         </ul>
         <div className="mx-6 grid gap-1 border-t border-ink/10 py-6 text-sm font-medium">
-          <Link href="/account" onClick={closeMenu} className="py-2">
+          <Link href="/account" onClick={closeMenu} className="w-fit py-2 transition-colors hover:text-ember">
             {account ? t.nav.myAccount(account.name) : t.nav.signInRegister}
           </Link>
-          <Link href="/wishlist" onClick={closeMenu} className="py-2">
+          <Link href="/wishlist" onClick={closeMenu} className="w-fit py-2 transition-colors hover:text-ember">
             {t.nav.wishlist} {wishCount > 0 && `(${wishCount})`}
           </Link>
-          <Link href="/help/faq" onClick={closeMenu} className="py-2">
+          <Link href="/help/faq" onClick={closeMenu} className="w-fit py-2 transition-colors hover:text-ember">
             {t.nav.helpFaq}
           </Link>
           <div className="mt-4 flex items-center gap-3">
