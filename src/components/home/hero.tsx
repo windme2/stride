@@ -187,7 +187,7 @@ export function Hero() {
             className="mt-12 flex items-center gap-4 max-lg:hidden"
           >
             <div className="flex -space-x-3">
-              {["p-rs-pink", "p-retro-red", "p-ksw-teal", "p-af1-white"].map((src) => (
+              {["p-rally-blush", "p-radial-flame", "p-kinetic-teal", "p-classic-white"].map((src) => (
                 <div
                   key={src}
                   className="relative size-11 overflow-hidden rounded-full border-2 border-bone"

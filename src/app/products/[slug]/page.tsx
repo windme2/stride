@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { ProductCard } from "@/components/product/product-card";
 import { ProductPurchase } from "@/components/product/product-purchase";
 import { RecentlyViewed, TrackView } from "@/components/product/recently-viewed";
@@ -33,7 +34,16 @@ function reviewsFor(slug: string) {
   return [0, 1, 2].map((i) => reviewPool[(seed + i * 2) % reviewPool.length]);
 }
 
-export default async function ProductPage({ params }: PageProps<"/products/[slug]">) {
+export default function ProductPage({ params }: PageProps<"/products/[slug]">) {
+  // The params read lives inside <Suspense> so the route's App Shell stays URL-independent.
+  return (
+    <Suspense fallback={<ProductSkeleton />}>
+      <Product params={params} />
+    </Suspense>
+  );
+}
+
+async function Product({ params }: Pick<PageProps<"/products/[slug]">, "params">) {
   const { slug } = await params;
   const p = getProduct(slug);
   if (!p) notFound();
@@ -156,5 +166,23 @@ function Disclosure({ title, open = false, children }: { title: string; open?: b
       </summary>
       <div className="mt-3 text-sm leading-relaxed text-ink/70">{children}</div>
     </details>
+  );
+}
+
+function ProductSkeleton() {
+  return (
+    <div className="container-x pt-6 pb-24 md:pt-10" aria-busy="true">
+      <div className="h-4 w-48 rounded-full bg-sand" />
+      <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:gap-16">
+        <div className="aspect-square animate-pulse rounded-[2rem] bg-sand lg:col-span-7" />
+        <div className="space-y-5 lg:col-span-5">
+          <div className="h-3 w-32 rounded-full bg-sand" />
+          <div className="h-14 w-3/4 rounded-2xl bg-sand" />
+          <div className="h-7 w-28 rounded-full bg-sand" />
+          <div className="h-24 rounded-2xl bg-sand" />
+          <div className="h-14 rounded-full bg-sand" />
+        </div>
+      </div>
+    </div>
   );
 }

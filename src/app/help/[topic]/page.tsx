@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { ShippingText } from "@/components/ui/money-text";
 import { getHelpPage, helpPages } from "@/lib/content";
 
@@ -12,7 +13,26 @@ export async function generateMetadata({ params }: PageProps<"/help/[topic]">): 
   return page ? { title: page.title, description: page.intro.replace(/\s*\{\w+\}/g, "") } : {};
 }
 
-export default async function HelpTopicPage({ params }: PageProps<"/help/[topic]">) {
+export default function HelpTopicPage({ params }: PageProps<"/help/[topic]">) {
+  // The params read lives inside <Suspense> so the route's App Shell stays URL-independent.
+  return (
+    <Suspense fallback={<HelpTopicSkeleton />}>
+      <HelpTopic params={params} />
+    </Suspense>
+  );
+}
+
+function HelpTopicSkeleton() {
+  return (
+    <div className="space-y-5" aria-busy="true">
+      <div className="h-14 w-2/3 rounded-2xl bg-sand" />
+      <div className="h-6 w-full rounded-full bg-sand" />
+      <div className="mt-12 h-48 animate-pulse rounded-2xl bg-sand" />
+    </div>
+  );
+}
+
+async function HelpTopic({ params }: Pick<PageProps<"/help/[topic]">, "params">) {
   const page = getHelpPage((await params).topic);
   if (!page) notFound();
 

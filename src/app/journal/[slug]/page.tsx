@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { ArticleCard } from "@/components/home/editorial";
 import { ProductCard } from "@/components/product/product-card";
 import { Breadcrumbs } from "@/components/ui/bits";
@@ -24,7 +25,32 @@ export async function generateMetadata({ params }: PageProps<"/journal/[slug]">)
   };
 }
 
-export default async function ArticlePage({ params }: PageProps<"/journal/[slug]">) {
+export default function ArticlePage({ params }: PageProps<"/journal/[slug]">) {
+  // The params read lives inside <Suspense> so the route's App Shell stays URL-independent.
+  return (
+    <Suspense fallback={<ArticleSkeleton />}>
+      <Article params={params} />
+    </Suspense>
+  );
+}
+
+function ArticleSkeleton() {
+  return (
+    <div className="pb-24" aria-busy="true">
+      <div className="container-x max-w-4xl space-y-5 pt-8 md:pt-14">
+        <div className="h-4 w-40 rounded-full bg-sand" />
+        <div className="h-3 w-56 rounded-full bg-sand" />
+        <div className="h-16 w-4/5 rounded-2xl bg-sand" />
+        <div className="h-6 w-2/3 rounded-full bg-sand" />
+      </div>
+      <div className="container-x mt-12">
+        <div className="aspect-[16/9] animate-pulse rounded-[2rem] bg-sand" />
+      </div>
+    </div>
+  );
+}
+
+async function Article({ params }: Pick<PageProps<"/journal/[slug]">, "params">) {
   const a = getArticle((await params).slug);
   if (!a) notFound();
 

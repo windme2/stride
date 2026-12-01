@@ -62,8 +62,8 @@ const c = (name: string, hex: string): Colorway => ({ name, hex });
 export const products: Product[] = [
   /* ───────── Lifestyle ───────── */
   make({
-    slug: "classic-low-07", name: "Classic Low ’07", brand: "Heritage", category: "Lifestyle",
-    price: 4200, image: "/images/p-af1-white.jpg", colors: [c("Triple White", "#f5f5f4"), c("Black", "#111111")],
+    slug: "classic-low-prime", name: "Classic Low Prime", brand: "Heritage", category: "Lifestyle",
+    price: 4200, image: "/images/p-classic-white.jpg", colors: [c("Triple White", "#f5f5f4"), c("Black", "#111111")],
     tag: "Best Seller", rating: 4.9, reviewCount: 612, addedAt: "2026-03-02",
     desc: "The clean low-top that goes with everything. Crisp full-grain leather, a cushioned collar and a sole that has seen it all.",
     det: [
@@ -73,8 +73,8 @@ export const products: Product[] = [
     ],
   }),
   make({
-    slug: "air-sunset-1", name: "Air Sunset 1", brand: "Heritage", category: "Lifestyle",
-    price: 5290, image: "/images/p-max-orange.jpg", colors: [c("Sunset", "#fb923c"), c("Sail", "#f5f5f4"), c("Pewter", "#a8a29e")],
+    slug: "halo-sunset", name: "Halo Sunset", brand: "Heritage", category: "Lifestyle",
+    price: 5290, image: "/images/p-halo-sunset.jpg", colors: [c("Sunset", "#fb923c"), c("Sail", "#f5f5f4"), c("Pewter", "#a8a29e")],
     tag: "Best Seller", rating: 4.8, reviewCount: 403, addedAt: "2026-06-21",
     desc: "A visible air unit and a sunset-orange mudguard. The everyday icon, refreshed for the season.",
     det: [
@@ -85,7 +85,7 @@ export const products: Product[] = [
   }),
   make({
     slug: "kinetic-teal", name: "Kinetic Teal", brand: "Northway", category: "Lifestyle",
-    price: 4390, image: "/images/p-ksw-teal.jpg", colors: [c("Deep Teal", "#0f766e"), c("Tangerine", "#fb923c"), c("White", "#f5f5f4")],
+    price: 4390, image: "/images/p-kinetic-teal.jpg", colors: [c("Deep Teal", "#0f766e"), c("Tangerine", "#fb923c"), c("White", "#f5f5f4")],
     tag: "New", rating: 4.6, reviewCount: 64, addedAt: "2026-11-05", soldOut: ["12"],
     desc: "Bold colour blocking on a lightweight runner silhouette. Teal, tangerine and white, made to be seen.",
     det: [
@@ -95,8 +95,8 @@ export const products: Product[] = [
     ],
   }),
   make({
-    slug: "air-sunburst-90", name: "Air Sunburst 90", brand: "Heritage", category: "Lifestyle",
-    price: 5590, image: "/images/p-air-sunburst.jpg", colors: [c("Sunburst", "#f59e0b"), c("Rust", "#c2410c")],
+    slug: "halo-sunburst", name: "Halo Sunburst", brand: "Heritage", category: "Lifestyle",
+    price: 5590, image: "/images/p-halo-sunburst.jpg", colors: [c("Sunburst", "#f59e0b"), c("Rust", "#c2410c")],
     tag: "New", rating: 4.8, reviewCount: 77, addedAt: "2026-11-22",
     desc: "Rich suede in rust and marigold over a classic visible-air sole. A warm-weather favourite that turns heads.",
     det: [
@@ -106,14 +106,14 @@ export const products: Product[] = [
     ],
   }),
   make({
-    slug: "air-violet-90", name: "Air Violet 90", brand: "Heritage", category: "Lifestyle",
-    price: 4990, compareAt: 5890, image: "/images/p-air-violet.jpg", colors: [c("Violet", "#6366f1"), c("Black", "#111111")],
+    slug: "halo-violet", name: "Halo Violet", brand: "Heritage", category: "Lifestyle",
+    price: 4990, compareAt: 5890, image: "/images/p-halo-violet.jpg", colors: [c("Violet", "#6366f1"), c("Black", "#111111")],
     rating: 4.6, reviewCount: 91, addedAt: "2025-12-04",
     desc: "Tonal violet from toe to heel with a glowing air unit. Loud colour, easy comfort.",
     det: [
       "Synthetic leather and mesh upper",
       "Visible air cushioning",
-      "Reflective swoosh detail",
+      "Reflective side-stripe detail",
     ],
   }),
   make({
@@ -123,7 +123,7 @@ export const products: Product[] = [
     desc: "A sculpted cage over a sock-like knit. Ocean blue meets coral for a runner made for the city.",
     det: [
       "Knit bootie with TPU cage",
-      "Boost-style foam midsole",
+      "Bouncy pellet-foam midsole",
       "Rubber outsole",
     ],
   }),
@@ -145,7 +145,7 @@ export const products: Product[] = [
     desc: "The classic low in full canary yellow with metallic silver accents. Built to stand out.",
     det: [
       "Smooth leather upper",
-      "Metallic swoosh and lace tag",
+      "Metallic side panel and lace tag",
       "Rubber cupsole",
     ],
   }),
@@ -157,7 +157,7 @@ export const products: Product[] = [
     det: [
       "Layered leather overlays",
       "Stacked platform midsole",
-      "Double swoosh branding",
+      "Layered side-panel overlays",
     ],
   }),
   make({
@@ -173,7 +173,7 @@ export const products: Product[] = [
   }),
   make({
     slug: "ghost-grey-024", name: "Drop 024 · Ghost Grey", brand: "Stride Lab", category: "Lifestyle",
-    price: 8390, image: "/images/drop-af1-mono.jpg", colors: [c("Ghost Grey", "#9ca3af")],
+    price: 8390, image: "/images/drop-ghost-grey.jpg", colors: [c("Ghost Grey", "#9ca3af")],
     tag: "Limited", rating: 0, reviewCount: 0, addedAt: "2026-11-27", upcoming: true,
     desc: "Tonal suede, tumbled leather and a translucent outsole. 800 numbered pairs. One per customer.",
     det: [
@@ -185,19 +185,19 @@ export const products: Product[] = [
   }),
 
   make({
-    slug: "574-frost", name: "574 Frost", brand: "Northway", category: "Lifestyle",
-    price: 3490, image: "/images/p-574-frost.jpg", colors: [c("Frost White", "#f1f5f9"), c("Peach", "#fdba74")],
+    slug: "meridian-frost", name: "Meridian Frost", brand: "Northway", category: "Lifestyle",
+    price: 3490, image: "/images/p-meridian-frost.jpg", colors: [c("Frost White", "#f1f5f9"), c("Peach", "#fdba74")],
     tag: "New", rating: 4.6, reviewCount: 188, addedAt: "2026-11-21",
     desc: "A heritage runner in frosty white suede and mesh with a peach logo. Soft underfoot, easy to wear every day.",
     det: [
       "Suede and mesh upper",
-      "ENCAP-style cushioned midsole",
+      "Encapsulated cushioned midsole",
       "Rubber outsole",
     ],
   }),
   make({
-    slug: "low-dunk-panda", name: "Low Dunk Panda", brand: "Courtside", category: "Lifestyle",
-    price: 3990, image: "/images/p-low-dunk-panda.jpg", colors: [c("White / Black", "#f5f5f4")],
+    slug: "pivot-low-mono", name: "Pivot Low Mono", brand: "Courtside", category: "Lifestyle",
+    price: 3990, image: "/images/p-pivot-low-mono.jpg", colors: [c("White / Black", "#f5f5f4")],
     tag: "Best Seller", rating: 4.9, reviewCount: 844, addedAt: "2026-01-12", soldOut: ["8.5", "9"],
     desc: "The black-and-white low that goes with everything. Clean leather overlays and a padded, low-cut collar.",
     det: [
@@ -209,8 +209,8 @@ export const products: Product[] = [
 
   /* ───────── Running ───────── */
   make({
-    slug: "rs-blush-runner", name: "RS Blush Runner", brand: "Stride Lab", category: "Running",
-    price: 4890, image: "/images/p-rs-pink.jpg", colors: [c("Blush", "#f9c6b8"), c("Bone", "#f5f5f4"), c("Apricot", "#fb923c")],
+    slug: "rally-blush-runner", name: "Rally Blush Runner", brand: "Stride Lab", category: "Running",
+    price: 4890, image: "/images/p-rally-blush.jpg", colors: [c("Blush", "#f9c6b8"), c("Bone", "#f5f5f4"), c("Apricot", "#fb923c")],
     tag: "New", rating: 4.7, reviewCount: 96, addedAt: "2026-11-12", soldOut: ["10.5"],
     desc: "Chunky retro-runner lines with modern comfort. Layered mesh and suede in a soft blush palette.",
     det: [
@@ -281,14 +281,14 @@ export const products: Product[] = [
     tag: "Limited", rating: 4.8, reviewCount: 72, addedAt: "2026-11-25", soldOut: ["7", "12"],
     desc: "A seamless white knit with a sculpted cage and red rope laces, on our bounciest full-length foam.",
     det: [
-      "Primeknit-style upper",
+      "Engineered knit upper",
       "Full-length energy-return foam",
       "Contrast rope laces",
     ],
   }),
   make({
-    slug: "air-varsity-90", name: "Air Varsity 90", brand: "Heritage", category: "Running",
-    price: 5290, image: "/images/p-air-varsity-90.jpg", colors: [c("Navy / Maize", "#1e3a8a"), c("White", "#f5f5f4")],
+    slug: "halo-varsity", name: "Halo Varsity", brand: "Heritage", category: "Running",
+    price: 5290, image: "/images/p-halo-varsity.jpg", colors: [c("Navy / Maize", "#1e3a8a"), c("White", "#f5f5f4")],
     rating: 4.7, reviewCount: 133, addedAt: "2026-10-14",
     desc: "The ’90s runner in navy and maize, with layered leather, mesh and a visible air unit in the heel.",
     det: [
@@ -300,8 +300,8 @@ export const products: Product[] = [
 
   /* ───────── Basketball ───────── */
   make({
-    slug: "retro-xii-flame", name: "Retro XII Flame", brand: "Courtside", category: "Basketball",
-    price: 7390, image: "/images/p-retro-red.jpg", colors: [c("Flame Red", "#dc2626"), c("Black", "#111111")],
+    slug: "radial-flame", name: "Radial Flame", brand: "Courtside", category: "Basketball",
+    price: 7390, image: "/images/p-radial-flame.jpg", colors: [c("Flame Red", "#dc2626"), c("Black", "#111111")],
     tag: "Limited", rating: 4.9, reviewCount: 187, addedAt: "2026-10-30", soldOut: ["8", "9", "9.5", "11"],
     desc: "Stitched leather radiating from the toe, a carbon shank and full-length cushioning. A court legend in flame red.",
     det: [
@@ -311,14 +311,14 @@ export const products: Product[] = [
     ],
   }),
   make({
-    slug: "retro-one-chicago", name: "Retro One “Chicago”", brand: "Courtside", category: "Basketball",
-    price: 6590, image: "/images/hero-jordan.jpg", colors: [c("Varsity Red", "#b91c1c"), c("White", "#f5f5f4")],
+    slug: "retro-high-varsity", name: "Retro High Varsity", brand: "Courtside", category: "Basketball",
+    price: 6590, image: "/images/hero-court-high.jpg", colors: [c("Varsity Red", "#b91c1c"), c("White", "#f5f5f4")],
     tag: "Limited", rating: 4.9, reviewCount: 529, addedAt: "2026-09-12", soldOut: ["8.5", "10"],
     desc: "The high-top that started it all, in the red, white and black colourway everyone knows.",
     det: [
       "Premium leather upper",
       "Encapsulated heel cushioning",
-      "Wings logo on the collar",
+      "Embossed logo on the collar",
     ],
   }),
   make({
@@ -355,7 +355,7 @@ export const products: Product[] = [
     ],
   }),
   make({
-    slug: "retro-high-shattered", name: "Retro High Shattered", brand: "Courtside", category: "Basketball",
+    slug: "retro-high-ember", name: "Retro High Ember", brand: "Courtside", category: "Basketball",
     price: 6290, image: "/images/cat-lifestyle.jpg", colors: [c("Starfish / Black", "#ea580c")],
     tag: "Limited", rating: 4.9, reviewCount: 176, addedAt: "2026-10-02", soldOut: ["9", "10"],
     desc: "Bold orange and black on premium leather, inspired by the night the backboard broke.",
@@ -381,7 +381,7 @@ export const products: Product[] = [
   /* ───────── Court ───────── */
   make({
     slug: "court-perforated", name: "Court Perforated", brand: "Heritage", category: "Court",
-    price: 3290, compareAt: 4190, image: "/images/p-puma-court.jpg", colors: [c("White / Navy", "#f5f5f4"), c("Slate", "#1f2937")],
+    price: 3290, compareAt: 4190, image: "/images/p-court-perforated.jpg", colors: [c("White / Navy", "#f5f5f4"), c("Slate", "#1f2937")],
     rating: 4.6, reviewCount: 158, addedAt: "2025-09-14", soldOut: ["7", "7.5"],
     desc: "A tennis-inspired classic with a perforated side panel. Lightweight, flexible and easy to live in.",
     det: [
@@ -391,13 +391,13 @@ export const products: Product[] = [
     ],
   }),
   make({
-    slug: "court-react-white", name: "Court React White", brand: "Heritage", category: "Court",
+    slug: "court-bounce-white", name: "Court Bounce White", brand: "Heritage", category: "Court",
     price: 3790, image: "/images/p-court-react.jpg", colors: [c("White / Red", "#f5f5f4"), c("Black", "#111111")],
     rating: 4.6, reviewCount: 133, addedAt: "2026-05-30",
     desc: "A crisp white court shoe with a softer foam sole and a hit of red at the heel.",
     det: [
       "Leather and synthetic upper",
-      "Soft react-style foam",
+      "Soft responsive foam",
       "Rubber cupsole",
     ],
   }),
@@ -460,13 +460,13 @@ export const products: Product[] = [
 
   /* ───────── Skate ───────── */
   make({
-    slug: "high-dunk-peach", name: "High Dunk Peach", brand: "Courtside", category: "Skate",
-    price: 4690, image: "/images/p-dunk-peach.jpg", colors: [c("Peach", "#fdba8c"), c("Black", "#111111"), c("Stone", "#e7e5e4")],
+    slug: "pivot-high-peach", name: "Pivot High Peach", brand: "Courtside", category: "Skate",
+    price: 4690, image: "/images/p-pivot-high-peach.jpg", colors: [c("Peach", "#fdba8c"), c("Black", "#111111"), c("Stone", "#e7e5e4")],
     tag: "Limited", rating: 4.7, reviewCount: 122, addedAt: "2026-10-08", soldOut: ["6", "6.5"],
     desc: "A high-top built for the court and claimed by the skate park. Soft peach overlays on a clean leather base.",
     det: [
       "Leather upper with padded high collar",
-      "Zoom-style insole",
+      "Responsive cushioned insole",
       "Gum rubber outsole",
     ],
   }),
@@ -494,7 +494,7 @@ export const products: Product[] = [
   }),
   make({
     slug: "canvas-hi-split", name: "Canvas Hi Split", brand: "Heritage", category: "Skate",
-    price: 2690, image: "/images/journal-chuck.jpg", colors: [c("Red / Black", "#dc2626")],
+    price: 2690, image: "/images/journal-canvas-hi.jpg", colors: [c("Red / Black", "#dc2626")],
     tag: "New", rating: 4.6, reviewCount: 45, addedAt: "2026-11-10",
     desc: "Half red, half black: a split-colour take on the canvas high-top with a cream foxing stripe.",
     det: [
@@ -505,8 +505,8 @@ export const products: Product[] = [
   }),
 
   make({
-    slug: "low-dunk-ceramic", name: "Low Dunk Ceramic", brand: "Courtside", category: "Skate",
-    price: 4290, image: "/images/p-low-dunk-ceramic.jpg", colors: [c("Ceramic / Green", "#ea580c")],
+    slug: "pivot-low-ceramic", name: "Pivot Low Ceramic", brand: "Courtside", category: "Skate",
+    price: 4290, image: "/images/p-pivot-low-ceramic.jpg", colors: [c("Ceramic / Green", "#ea580c")],
     tag: "Limited", rating: 4.8, reviewCount: 164, addedAt: "2026-07-28", soldOut: ["9.5"],
     desc: "Bright ceramic orange with forest-green overlays. Padded tongue and a grippy cupsole built for the park.",
     det: [
@@ -541,7 +541,7 @@ export const products: Product[] = [
   }),
   make({
     slug: "mesh-grid-knit", name: "Mesh Grid Knit", brand: "Stride Lab", category: "Training",
-    price: 3990, image: "/images/p-forum.jpg", colors: [c("Grey / Volt", "#9ca3af"), c("Black", "#111111")],
+    price: 3990, image: "/images/p-mesh-grid.jpg", colors: [c("Grey / Volt", "#9ca3af"), c("Black", "#111111")],
     tag: "Best Seller", rating: 4.6, reviewCount: 167, addedAt: "2026-04-18",
     desc: "An open-grid knit that breathes through every rep, with a flat, grippy sole for lifting days.",
     det: [
@@ -576,8 +576,8 @@ export const products: Product[] = [
 
   /* ───────── Outdoor ───────── */
   make({
-    slug: "247-olive-trail", name: "247 Olive Trail", brand: "Northway", category: "Outdoor",
-    price: 3890, compareAt: 4590, image: "/images/p-nb-olive.jpg", colors: [c("Olive", "#57534e"), c("Sea Salt", "#f5f5f4")],
+    slug: "ridge-olive-trail", name: "Ridge Olive Trail", brand: "Northway", category: "Outdoor",
+    price: 3890, compareAt: 4590, image: "/images/p-ridge-olive.jpg", colors: [c("Olive", "#57534e"), c("Sea Salt", "#f5f5f4")],
     rating: 4.5, reviewCount: 88, addedAt: "2025-11-03",
     desc: "City-to-trail versatility with a grippy outsole and a sock-like fit. The weekend shoe that does weekdays too.",
     det: [
@@ -588,7 +588,7 @@ export const products: Product[] = [
   }),
   make({
     slug: "classic-low-utility", name: "Classic Low Utility", brand: "Heritage", category: "Outdoor",
-    price: 4890, image: "/images/hero-af1-black.jpg", colors: [c("Triple Black", "#111111")],
+    price: 4890, image: "/images/hero-classic-black.jpg", colors: [c("Triple Black", "#111111")],
     rating: 4.8, reviewCount: 298, addedAt: "2026-07-07", soldOut: ["6"],
     desc: "Triple black with utility details: toggle lacing, webbing pull tabs and a tougher leather that shrugs off city wear.",
     det: [

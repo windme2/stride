@@ -58,7 +58,7 @@ export function ProductCard({
 
         {tag && (
           <span
-            className={`pointer-events-none absolute top-3 left-3 rounded-full px-3 py-1 text-[10px] font-bold tracking-wider uppercase ${
+            className={`pointer-events-none absolute top-3 left-3 max-w-[calc(100%-4.25rem)] rounded-2xl px-3 py-1 text-[10px] leading-tight font-bold tracking-wider uppercase max-sm:px-2.5 max-sm:tracking-wide ${
               accent ? "bg-ember text-bone" : "bg-bone text-ink"
             }`}
           >

@@ -190,19 +190,19 @@ export function ShopView() {
             )}
           </p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 max-sm:w-full">
           <button
             onClick={() => setDrawer(true)}
-            className="inline-flex items-center gap-2 rounded-full border border-ink/15 px-5 py-2.5 text-sm font-semibold lg:hidden"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full border border-ink/15 px-5 py-2.5 text-sm font-semibold lg:hidden"
           >
             <Sliders width={16} height={16} /> {t.shopPage.filters}{activeCount > 0 && ` (${activeCount})`}
           </button>
-          <label className="flex items-center gap-2 text-sm">
+          <label className="flex min-w-0 items-center gap-2 text-sm max-sm:flex-1">
             <span className="text-ink/55 max-sm:sr-only">{t.shopPage.sortBy}</span>
             <select
               value={filters.sort}
               onChange={(e) => setSort(e.target.value)}
-              className="rounded-full border border-ink/15 bg-white/70 px-4 py-2.5 text-sm font-semibold outline-none focus:border-ink"
+              className="min-w-0 rounded-full border border-ink/15 bg-white/70 px-4 py-2.5 text-sm font-semibold outline-none focus:border-ink max-sm:w-full"
             >
               {sorts.map((s) => (
                 <option key={s} value={s}>

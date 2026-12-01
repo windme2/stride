@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useState, type FormEvent } from "react";
 import { copy as t } from "@/lib/copy";
 import { formatDate } from "@/lib/format";
+import { distribution } from "@/lib/reviews";
 import { actions, useStore, type UserReview } from "@/lib/store";
 import { toast } from "@/lib/ui-store";
 import { Stars } from "../ui/bits";
@@ -16,29 +17,6 @@ type SeedReview = { name: string; rating: number; title: string; body: string };
 type ShownReview = SeedReview & { id: string; mine?: boolean; date?: string };
 
 const STARS = [5, 4, 3, 2, 1] as const;
-
-/**
- * Spread `count` reviews over 1–5 stars so the average matches `rating`
- * (a smooth exponential profile, solved by bisection). Deterministic.
- */
-function distribution(rating: number, count: number) {
-  const meanFor = (l: number) => {
-    const w = [1, 2, 3, 4, 5].map((k) => Math.exp(l * k));
-    const sum = w.reduce((a, b) => a + b, 0);
-    return w.reduce((a, b, i) => a + b * (i + 1), 0) / sum;
-  };
-  let lo = -10;
-  let hi = 10;
-  for (let i = 0; i < 50; i++) {
-    const mid = (lo + hi) / 2;
-    if (meanFor(mid) < rating) lo = mid;
-    else hi = mid;
-  }
-  const w = [1, 2, 3, 4, 5].map((k) => Math.exp(lo * k));
-  const sum = w.reduce((a, b) => a + b, 0);
-  const counts = w.map((x) => Math.round((x / sum) * count));
-  return { 1: counts[0], 2: counts[1], 3: counts[2], 4: counts[3], 5: counts[4] } as Record<number, number>;
-}
 
 export function ReviewsSection({
   slug,
