@@ -269,7 +269,7 @@ export function Hero() {
               ))}
             </div>
 
-            <div className="absolute inset-x-4 bottom-4 flex items-end justify-between gap-4 max-lg:hidden sm:inset-x-6 sm:bottom-6">
+            <div className="pointer-events-none absolute inset-x-4 bottom-4 flex items-end justify-between gap-4 max-lg:hidden sm:inset-x-6 sm:bottom-6">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={slide.id}
@@ -280,7 +280,7 @@ export function Hero() {
                 >
                   <Link
                     href={`/products/${slide.product.slug}`}
-                    className="group block rounded-2xl bg-bone/85 p-4 pr-6 backdrop-blur-md transition-colors hover:bg-bone sm:p-5 sm:pr-8"
+                    className="group pointer-events-auto block rounded-2xl bg-bone/85 p-4 pr-6 backdrop-blur-md transition-colors hover:bg-bone sm:p-5 sm:pr-8"
                   >
                     <p className="eyebrow">{slide.eyebrow}</p>
                     <p className="mt-1 text-lg font-bold">{slide.product.name}</p>
@@ -293,7 +293,6 @@ export function Hero() {
                   </Link>
                 </motion.div>
               </AnimatePresence>
-
             </div>
 
             <div className="absolute inset-x-0 bottom-0 h-1 bg-bone/20">
