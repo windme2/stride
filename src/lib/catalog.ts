@@ -298,6 +298,29 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "tempo-retro-runner", name: "Tempo Retro Runner", brand: "Northway", category: "Running",
+    price: 3590, image: "/images/p-tempo-retro-runner.jpg", colors: [c("White / Royal / Orange", "#1d4ed8"), c("Grey", "#9ca3af")],
+    tag: "New", rating: 4.6, reviewCount: 74, addedAt: "2026-11-24",
+    desc: "A late-’90s runner in white with royal blue and orange hits. Chunky, cushioned and happy on wet streets.",
+    det: [
+      "Mesh and synthetic leather upper",
+      "Cushioned foam midsole",
+      "Rubber outsole with flex grooves",
+    ],
+  }),
+  make({
+    slug: "silverline-runner", name: "Silverline Runner", brand: "Stride Lab", category: "Running",
+    price: 4590, image: "/images/p-silverline-runner.jpg", colors: [c("Pure Silver / Blue", "#cbd5e1")],
+    tag: "Limited", rating: 4.7, reviewCount: 58, addedAt: "2026-10-22", soldOut: ["7", "11"],
+    desc: "Metallic silver overlays, layered mesh and a sculpted heel. A Y2K runner that looks as fast as it feels.",
+    det: [
+      "Layered mesh upper with metallic overlays",
+      "Shock-absorbing heel pods",
+      "Segmented rubber outsole",
+    ],
+  }),
+
   /* ───────── Basketball ───────── */
   make({
     slug: "radial-flame", name: "Radial Flame", brand: "Courtside", category: "Basketball",
@@ -458,6 +481,29 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "clubhouse-low", name: "Clubhouse Low", brand: "Stride Lab", category: "Court",
+    price: 3290, image: "/images/p-clubhouse-low.jpg", colors: [c("White / Scarlet / Navy", "#f5f5f4")],
+    tag: "New", rating: 4.7, reviewCount: 96, addedAt: "2026-11-26",
+    desc: "A clean leather court shoe with a thin scarlet and navy stripe. Low profile, easy to pair, sharp enough for the office.",
+    det: [
+      "Soft leather upper",
+      "Perforated toe box",
+      "Rubber cupsole",
+    ],
+  }),
+  make({
+    slug: "baseline-court", name: "Baseline Court", brand: "Northway", category: "Court",
+    price: 2990, compareAt: 3590, image: "/images/p-baseline-court.jpg", colors: [c("White / Black", "#f5f5f4"), c("White / Green", "#166534")],
+    rating: 4.5, reviewCount: 137, addedAt: "2026-06-18",
+    desc: "Tennis-club white with a bold black logo panel and a suede heel. A court classic for every day.",
+    det: [
+      "Leather and mesh upper",
+      "Suede heel counter",
+      "Cushioned cupsole",
+    ],
+  }),
+
   /* ───────── Skate ───────── */
   make({
     slug: "pivot-high-peach", name: "Pivot High Peach", brand: "Courtside", category: "Skate",
@@ -527,6 +573,18 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "halfpipe-classic-black", name: "Halfpipe Classic Black", brand: "Northway", category: "Skate",
+    price: 2390, image: "/images/p-halfpipe-classic-black.jpg", colors: [c("Black / White", "#111111"), c("Navy / White", "#1e3a8a")],
+    tag: "Best Seller", rating: 4.8, reviewCount: 612, addedAt: "2025-10-14",
+    desc: "Black suede and canvas with the white side stripe. The low-top skate shoe that has been everywhere and still fits in.",
+    det: [
+      "Suede and canvas upper",
+      "Padded collar",
+      "Vulcanised waffle outsole",
+    ],
+  }),
+
   /* ───────── Training ───────── */
   make({
     slug: "aero-float-knit", name: "Aero Float Knit", brand: "Stride Lab", category: "Training",
@@ -571,6 +629,29 @@ export const products: Product[] = [
       "Breathable mesh upper",
       "Flat, wide heel",
       "Multi-surface rubber outsole",
+    ],
+  }),
+
+  make({
+    slug: "circuit-trainer", name: "Circuit Trainer", brand: "Stride Lab", category: "Training",
+    price: 3890, image: "/images/p-circuit-trainer.jpg", colors: [c("Black / Yellow", "#111111")],
+    rating: 4.6, reviewCount: 81, addedAt: "2026-09-09",
+    desc: "Black mesh with yellow stripes and a moulded heel clip. Stable for lifting, light enough for the treadmill after.",
+    det: [
+      "Engineered mesh upper",
+      "Moulded TPU heel clip",
+      "Firm, wide rubber outsole",
+    ],
+  }),
+  make({
+    slug: "scarlet-knit", name: "Scarlet Knit", brand: "Stride Lab", category: "Training",
+    price: 3690, image: "/images/p-scarlet-knit.jpg", colors: [c("Scarlet", "#b91c1c"), c("Cream", "#f5f0e1")],
+    tag: "New", rating: 4.5, reviewCount: 37, addedAt: "2026-11-12",
+    desc: "Tonal scarlet knit from laces to sole, with a printed tongue tag. Breathable and light for warm-up sessions.",
+    det: [
+      "Breathable perforated knit upper",
+      "Tonal laces",
+      "Lightweight foam sole",
     ],
   }),
 
