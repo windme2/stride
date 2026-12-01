@@ -2,8 +2,8 @@ import type { Category } from "./catalog";
 
 export const heroSlides = [
   { id: "street", eyebrow: "Everyday Runner", productSlug: "stride-mesh-low", image: "/images/hero-street.jpg" },
-  { id: "jordan", eyebrow: "Court Classic", productSlug: "retro-one-chicago", image: "/images/hero-jordan.jpg" },
-  { id: "black", eyebrow: "Triple Black", productSlug: "classic-low-utility", image: "/images/hero-af1-black.jpg" },
+  { id: "court", eyebrow: "Court Classic", productSlug: "retro-high-varsity", image: "/images/hero-court-high.jpg" },
+  { id: "black", eyebrow: "Triple Black", productSlug: "classic-low-utility", image: "/images/hero-classic-black.jpg" },
 ];
 
 /** Brand-level marketing stats (whole business, not this demo catalogue). */
@@ -103,7 +103,7 @@ export const articles: Article[] = [
     tag: "Style Guide",
     title: "Why the high-top never really left",
     excerpt: "From the court to the stage to the street: a short history of the silhouette that keeps coming back.",
-    image: "/images/journal-chuck.jpg",
+    image: "/images/journal-canvas-hi.jpg",
     readMinutes: 6,
     relatedCategory: "Skate",
     body: [

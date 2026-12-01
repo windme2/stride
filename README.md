@@ -32,18 +32,20 @@ Stride is a demo storefront for a sneaker shop in Bangkok. It is built to feel l
 
 Next.js 16 (App Router, Turbopack, Cache Components), React 19, TypeScript, Tailwind CSS v4 and Motion for the animation. Headings are set in Anton and body text in Manrope. Photos come from Unsplash.
 
+The brands (Heritage, Courtside, Northway, Stride Lab) and every product name are made up. Some Unsplash photos show real shoes, logos included; they are there to make the demo look lived-in, and the site is a showcase, not a shop that sells anything.
+
 ## Running it
 
-Needs Node 20.9+.
+Needs Node 22.12+ (the app alone runs on 20.9+, the Vitest tests need 22.12).
 
 ```bash
 npm install
 npm run dev
 ```
 
-`npm run build && npm start` for a production build, `npm run lint` to lint.
+`npm run build && npm start` for a production build, `npm run lint` to lint, `npm test` to run the unit tests. The tests cover the money and pricing rules, the review breakdown and the tracking timeline in `src/lib/__tests__/`.
 
-Most pages build as static HTML; the shop grid, product pages and journal posts are pre-rendered too. The only setting is `SITE_URL`, the site's public address (for example `SITE_URL=https://stride.example.com`), used for link previews, the sitemap and product structured data. On Vercel you can leave it out, because the project URL is used instead.
+Most pages build as static HTML; the shop grid, product pages, journal posts and help pages are pre-rendered too. On those `[slug]` routes the page reads `params` inside a `<Suspense>` boundary with a skeleton fallback, so the route's App Shell doesn't depend on the URL and Partial Prefetching can show it instantly when you follow a link. `/help` redirects to the FAQ from `next.config.ts`. The only setting is `SITE_URL`, the site's public address (for example `SITE_URL=https://stride.example.com`), used for link previews, the sitemap and product structured data. On Vercel you can leave it out, because the project URL is used instead.
 
 ## Notes
 
@@ -59,7 +61,7 @@ The desktop search box lives in a `flex-1` slot between the menu and the currenc
 
 Below `lg` the hero's copy and image share one grid cell (`grid-area: 1/1`), image behind and copy in front; from `lg` up they become two columns. Both layouts use the same `<Image>` elements with one `sizes` value, so a phone doesn't download a second set of photos.
 
-Review breakdowns are generated, not stored. `distribution()` in `src/components/product/reviews.tsx` spreads a product's review count over one to five stars on a smooth exponential curve and solves, by bisection, for the curve whose average matches the product's rating. Reviews you write are added on top.
+Review breakdowns are generated, not stored. `distribution()` in `src/lib/reviews.ts` spreads a product's review count over one to five stars on a smooth exponential curve and solves, by bisection, for the curve whose average matches the product's rating. The counts are rounded by largest remainder so the bars always add up to the review count. Reviews you write are added on top.
 
 Order tracking is simulated in `src/lib/tracking.ts`: each step is an offset in seconds from the order time, and a shared one-second clock (`src/lib/use-now.ts`) moves the timeline along.
 
