@@ -4,6 +4,8 @@ export const heroSlides = [
   { id: "street", eyebrow: "Everyday Runner", productSlug: "stride-mesh-low", image: "/images/hero-street.jpg" },
   { id: "court", eyebrow: "Court Classic", productSlug: "retro-high-varsity", image: "/images/hero-court-high.jpg" },
   { id: "black", eyebrow: "Triple Black", productSlug: "classic-low-utility", image: "/images/hero-classic-black.jpg" },
+  { id: "baseline", eyebrow: "Clean Court", productSlug: "baseline-court", image: "/images/hero-court-white.jpg" },
+  { id: "skate", eyebrow: "Skate Staple", productSlug: "halfpipe-classic-black", image: "/images/hero-skate-sand.jpg" },
 ];
 
 /** Brand-level marketing stats (whole business, not this demo catalogue). */

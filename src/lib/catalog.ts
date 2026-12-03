@@ -207,6 +207,18 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "meadow-canvas-hi", name: "Meadow Canvas Hi", brand: "Heritage", category: "Lifestyle",
+    price: 2490, image: "/images/p-meadow-canvas-hi.jpg", colors: [c("Meadow Green", "#15803d"), c("Egret", "#f5f5f4")],
+    tag: "New", rating: 4.6, reviewCount: 34, addedAt: "2026-11-30",
+    desc: "A canvas high-top in bright meadow green, with a rubber toe cap and contrast stitching. Pairs with just about anything.",
+    det: [
+      "Cotton canvas upper",
+      "Rubber toe cap and foxing stripe",
+      "Vulcanised rubber outsole",
+    ],
+  }),
+
   /* ───────── Running ───────── */
   make({
     slug: "rally-blush-runner", name: "Rally Blush Runner", brand: "Stride Lab", category: "Running",
@@ -298,6 +310,29 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "tempo-retro-runner", name: "Tempo Retro Runner", brand: "Northway", category: "Running",
+    price: 3590, image: "/images/p-tempo-retro-runner.jpg", colors: [c("White / Royal / Orange", "#1d4ed8"), c("Grey", "#9ca3af")],
+    tag: "New", rating: 4.6, reviewCount: 74, addedAt: "2026-11-24",
+    desc: "A late-’90s runner in white with royal blue and orange hits. Chunky, cushioned and happy on wet streets.",
+    det: [
+      "Mesh and synthetic leather upper",
+      "Cushioned foam midsole",
+      "Rubber outsole with flex grooves",
+    ],
+  }),
+  make({
+    slug: "silverline-runner", name: "Silverline Runner", brand: "Stride Lab", category: "Running",
+    price: 4590, image: "/images/p-silverline-runner.jpg", colors: [c("Pure Silver / Blue", "#cbd5e1")],
+    tag: "Limited", rating: 4.7, reviewCount: 58, addedAt: "2026-10-22", soldOut: ["7", "11"],
+    desc: "Metallic silver overlays, layered mesh and a sculpted heel. A Y2K runner that looks as fast as it feels.",
+    det: [
+      "Layered mesh upper with metallic overlays",
+      "Shock-absorbing heel pods",
+      "Segmented rubber outsole",
+    ],
+  }),
+
   /* ───────── Basketball ───────── */
   make({
     slug: "radial-flame", name: "Radial Flame", brand: "Courtside", category: "Basketball",
@@ -375,6 +410,29 @@ export const products: Product[] = [
       "Premium leather upper",
       "Encapsulated heel cushioning",
       "High-cut padded collar",
+    ],
+  }),
+
+  make({
+    slug: "ember-mid", name: "Ember Mid", brand: "Courtside", category: "Basketball",
+    price: 5290, image: "/images/p-ember-mid.jpg", colors: [c("Black / Ember", "#1c1917"), c("Glacier", "#7dd3fc")],
+    tag: "New", rating: 4.7, reviewCount: 41, addedAt: "2026-11-29",
+    desc: "A mid-cut for quick guards, with ember-orange laces, an icy outsole and a molded heel clip that locks you in on every cut.",
+    det: [
+      "Engineered mesh with TPU overlays",
+      "Molded heel clip",
+      "Herringbone traction outsole",
+    ],
+  }),
+  make({
+    slug: "spotlight-high", name: "Spotlight High", brand: "Courtside", category: "Basketball",
+    price: 4790, compareAt: 5590, image: "/images/p-spotlight-high.jpg", colors: [c("White / Black", "#f5f5f4"), c("Black", "#111111")],
+    rating: 4.5, reviewCount: 112, addedAt: "2026-08-14", soldOut: ["12"],
+    desc: "Big-stage looks for the playground: a white leather high-top with bold black panels and a cushioned midsole.",
+    det: [
+      "Leather and synthetic upper",
+      "Full-length foam midsole",
+      "Padded high collar",
     ],
   }),
 
@@ -458,6 +516,29 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "clubhouse-low", name: "Clubhouse Low", brand: "Stride Lab", category: "Court",
+    price: 3290, image: "/images/p-clubhouse-low.jpg", colors: [c("White / Scarlet / Navy", "#f5f5f4")],
+    tag: "New", rating: 4.7, reviewCount: 96, addedAt: "2026-11-26",
+    desc: "A clean leather court shoe with a thin scarlet and navy stripe. Low profile, easy to pair, sharp enough for the office.",
+    det: [
+      "Soft leather upper",
+      "Perforated toe box",
+      "Rubber cupsole",
+    ],
+  }),
+  make({
+    slug: "baseline-court", name: "Baseline Court", brand: "Northway", category: "Court",
+    price: 2990, compareAt: 3590, image: "/images/p-baseline-court.jpg", colors: [c("White / Black", "#f5f5f4"), c("White / Green", "#166534")],
+    rating: 4.5, reviewCount: 137, addedAt: "2026-06-18",
+    desc: "Tennis-club white with a bold black logo panel and a suede heel. A court classic for every day.",
+    det: [
+      "Leather and mesh upper",
+      "Suede heel counter",
+      "Cushioned cupsole",
+    ],
+  }),
+
   /* ───────── Skate ───────── */
   make({
     slug: "pivot-high-peach", name: "Pivot High Peach", brand: "Courtside", category: "Skate",
@@ -527,6 +608,18 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "halfpipe-classic-black", name: "Halfpipe Classic Black", brand: "Northway", category: "Skate",
+    price: 2390, image: "/images/p-halfpipe-classic-black.jpg", colors: [c("Black / White", "#111111"), c("Navy / White", "#1e3a8a")],
+    tag: "Best Seller", rating: 4.8, reviewCount: 612, addedAt: "2025-10-14",
+    desc: "Black suede and canvas with the white side stripe. The low-top skate shoe that has been everywhere and still fits in.",
+    det: [
+      "Suede and canvas upper",
+      "Padded collar",
+      "Vulcanised waffle outsole",
+    ],
+  }),
+
   /* ───────── Training ───────── */
   make({
     slug: "aero-float-knit", name: "Aero Float Knit", brand: "Stride Lab", category: "Training",
@@ -574,6 +667,29 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "circuit-trainer", name: "Circuit Trainer", brand: "Stride Lab", category: "Training",
+    price: 3890, image: "/images/p-circuit-trainer.jpg", colors: [c("Black / Yellow", "#111111")],
+    rating: 4.6, reviewCount: 81, addedAt: "2026-09-09",
+    desc: "Black mesh with yellow stripes and a moulded heel clip. Stable for lifting, light enough for the treadmill after.",
+    det: [
+      "Engineered mesh upper",
+      "Moulded TPU heel clip",
+      "Firm, wide rubber outsole",
+    ],
+  }),
+  make({
+    slug: "scarlet-knit", name: "Scarlet Knit", brand: "Stride Lab", category: "Training",
+    price: 3690, image: "/images/p-scarlet-knit.jpg", colors: [c("Scarlet", "#b91c1c"), c("Cream", "#f5f0e1")],
+    tag: "New", rating: 4.5, reviewCount: 37, addedAt: "2026-11-12",
+    desc: "Tonal scarlet knit from laces to sole, with a printed tongue tag. Breathable and light for warm-up sessions.",
+    det: [
+      "Breathable perforated knit upper",
+      "Tonal laces",
+      "Lightweight foam sole",
+    ],
+  }),
+
   /* ───────── Outdoor ───────── */
   make({
     slug: "ridge-olive-trail", name: "Ridge Olive Trail", brand: "Northway", category: "Outdoor",
@@ -617,6 +733,28 @@ export const products: Product[] = [
       "Water-resistant leather upper",
       "Gum rubber outsole",
       "Padded high collar",
+    ],
+  }),
+  make({
+    slug: "summit-mid-black", name: "Summit Mid Black", brand: "Northway", category: "Outdoor",
+    price: 4290, image: "/images/p-summit-mid-black.jpg", colors: [c("Black / Grey", "#27272a")],
+    tag: "Best Seller", rating: 4.8, reviewCount: 176, addedAt: "2026-09-02",
+    desc: "A waterproof mid hiker with suede overlays and a lugged outsole. Ready for wet ridges and long days out.",
+    det: [
+      "Waterproof suede and mesh upper",
+      "Ankle-supporting mid cut",
+      "Multi-directional lugged outsole",
+    ],
+  }),
+  make({
+    slug: "pinecrest-hiker", name: "Pinecrest Hiker", brand: "Northway", category: "Outdoor",
+    price: 3990, image: "/images/p-pinecrest-hiker.jpg", colors: [c("Stone Grey", "#78716c"), c("Charcoal", "#3f3f46")],
+    tag: "New", rating: 4.6, reviewCount: 27, addedAt: "2026-11-28",
+    desc: "A light low-cut hiker in stone grey, with a protective toe bumper and a grippy sole for forest trails.",
+    det: [
+      "Breathable mesh with suede overlays",
+      "Rubber toe bumper",
+      "Grippy trail outsole",
     ],
   }),
 ];
