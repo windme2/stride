@@ -2,7 +2,7 @@
 
 ### A sneaker store you can shop end to end, from the first scroll to the courier knocking.
 
-Stride is a demo storefront for a sneaker shop in Bangkok. It is built to feel like the real thing: 55 styles across seven categories, a bag that remembers you, a checkout that takes a sign-in or a guest, and an order you can watch move from "placed" to "delivered". Prices switch between US dollars and Thai baht with a little odometer roll. Nothing leaves the browser; the bag, wishlist, orders, reviews and account all live in `localStorage`, and no payment is ever taken.
+Stride is a demo storefront for a sneaker shop in Bangkok. It is built to feel like the real thing: 60 styles across seven categories, a bag that remembers you, a checkout that takes a sign-in or a guest, and an order you can watch move from "placed" to "delivered". Prices switch between US dollars and Thai baht with a little odometer roll. Nothing leaves the browser; the bag, wishlist, orders, reviews and account all live in `localStorage`, and no payment is ever taken.
 
 ![Hero](docs/hero.jpg)
 

@@ -207,6 +207,18 @@ export const products: Product[] = [
     ],
   }),
 
+  make({
+    slug: "meadow-canvas-hi", name: "Meadow Canvas Hi", brand: "Heritage", category: "Lifestyle",
+    price: 2490, image: "/images/p-meadow-canvas-hi.jpg", colors: [c("Meadow Green", "#15803d"), c("Egret", "#f5f5f4")],
+    tag: "New", rating: 4.6, reviewCount: 34, addedAt: "2026-11-30",
+    desc: "A canvas high-top in bright meadow green, with a rubber toe cap and contrast stitching. Pairs with just about anything.",
+    det: [
+      "Cotton canvas upper",
+      "Rubber toe cap and foxing stripe",
+      "Vulcanised rubber outsole",
+    ],
+  }),
+
   /* ───────── Running ───────── */
   make({
     slug: "rally-blush-runner", name: "Rally Blush Runner", brand: "Stride Lab", category: "Running",
@@ -398,6 +410,29 @@ export const products: Product[] = [
       "Premium leather upper",
       "Encapsulated heel cushioning",
       "High-cut padded collar",
+    ],
+  }),
+
+  make({
+    slug: "ember-mid", name: "Ember Mid", brand: "Courtside", category: "Basketball",
+    price: 5290, image: "/images/p-ember-mid.jpg", colors: [c("Black / Ember", "#1c1917"), c("Glacier", "#7dd3fc")],
+    tag: "New", rating: 4.7, reviewCount: 41, addedAt: "2026-11-29",
+    desc: "A mid-cut for quick guards, with ember-orange laces, an icy outsole and a molded heel clip that locks you in on every cut.",
+    det: [
+      "Engineered mesh with TPU overlays",
+      "Molded heel clip",
+      "Herringbone traction outsole",
+    ],
+  }),
+  make({
+    slug: "spotlight-high", name: "Spotlight High", brand: "Courtside", category: "Basketball",
+    price: 4790, compareAt: 5590, image: "/images/p-spotlight-high.jpg", colors: [c("White / Black", "#f5f5f4"), c("Black", "#111111")],
+    rating: 4.5, reviewCount: 112, addedAt: "2026-08-14", soldOut: ["12"],
+    desc: "Big-stage looks for the playground: a white leather high-top with bold black panels and a cushioned midsole.",
+    det: [
+      "Leather and synthetic upper",
+      "Full-length foam midsole",
+      "Padded high collar",
     ],
   }),
 
@@ -698,6 +733,28 @@ export const products: Product[] = [
       "Water-resistant leather upper",
       "Gum rubber outsole",
       "Padded high collar",
+    ],
+  }),
+  make({
+    slug: "summit-mid-black", name: "Summit Mid Black", brand: "Northway", category: "Outdoor",
+    price: 4290, image: "/images/p-summit-mid-black.jpg", colors: [c("Black / Grey", "#27272a")],
+    tag: "Best Seller", rating: 4.8, reviewCount: 176, addedAt: "2026-09-02",
+    desc: "A waterproof mid hiker with suede overlays and a lugged outsole. Ready for wet ridges and long days out.",
+    det: [
+      "Waterproof suede and mesh upper",
+      "Ankle-supporting mid cut",
+      "Multi-directional lugged outsole",
+    ],
+  }),
+  make({
+    slug: "pinecrest-hiker", name: "Pinecrest Hiker", brand: "Northway", category: "Outdoor",
+    price: 3990, image: "/images/p-pinecrest-hiker.jpg", colors: [c("Stone Grey", "#78716c"), c("Charcoal", "#3f3f46")],
+    tag: "New", rating: 4.6, reviewCount: 27, addedAt: "2026-11-28",
+    desc: "A light low-cut hiker in stone grey, with a protective toe bumper and a grippy sole for forest trails.",
+    det: [
+      "Breathable mesh with suede overlays",
+      "Rubber toe bumper",
+      "Grippy trail outsole",
     ],
   }),
 ];
