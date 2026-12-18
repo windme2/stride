@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState, type FormEvent } from "react";
+import { useState } from "react";
 import { actions, type CartItem, useStore } from "@/lib/store";
 import { findPromo } from "@/lib/pricing";
 import { Trash, Truck } from "../ui/icons";
@@ -86,15 +86,15 @@ export function PromoForm() {
     return (
       <div className="flex items-center justify-between rounded-2xl border border-dashed border-ember/50 px-4 py-3 text-sm">
         <span>{t.cart.applied(promo.code)}</span>
-        <button onClick={() => actions.removePromo()} className="text-xs font-semibold text-ink/55 hover:text-ember">
+        <button type="button" onClick={() => actions.removePromo()} className="text-xs font-semibold text-ink/55 hover:text-ember">
           {t.cart.remove}
         </button>
       </div>
     );
   }
 
-  const submit = (e: FormEvent) => {
-    e.preventDefault();
+  // Not a <form>: this field also sits inside the checkout form, and forms can't nest.
+  const apply = () => {
     if (!code.trim()) return;
     if (actions.applyPromo(code)) {
       setCode("");
@@ -103,7 +103,7 @@ export function PromoForm() {
   };
 
   return (
-    <form onSubmit={submit}>
+    <div role="group" aria-label={t.cart.promo}>
       <label htmlFor="promo" className="sr-only">
         {t.cart.promo}
       </label>
@@ -115,12 +115,17 @@ export function PromoForm() {
             setCode(e.target.value);
             setError("");
           }}
+          onKeyDown={(e) => {
+            if (e.key !== "Enter") return;
+            e.preventDefault();
+            apply();
+          }}
           placeholder={t.cart.promo}
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? "promo-err" : undefined}
           className="w-full min-w-0 flex-1 rounded-full border border-ink/15 bg-white/70 px-4 py-2.5 text-sm uppercase outline-none placeholder:normal-case focus:border-ink"
         />
-        <button className="rounded-full border border-ink px-5 text-sm font-semibold transition-colors hover:bg-ink hover:text-bone">
+        <button type="button" onClick={apply} className="rounded-full border border-ink px-5 text-sm font-semibold transition-colors hover:bg-ink hover:text-bone">
           {t.cart.apply}
         </button>
       </div>
@@ -129,7 +134,7 @@ export function PromoForm() {
           {error}
         </p>
       )}
-    </form>
+    </div>
   );
 }
 

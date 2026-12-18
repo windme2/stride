@@ -25,7 +25,7 @@ export const viewport: Viewport = { themeColor: "#f4f2ee" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${anton.variable} ${manrope.variable} h-full antialiased`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${anton.variable} ${manrope.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
         <a
           href="#main"

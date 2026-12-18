@@ -28,7 +28,7 @@ export function CompareView() {
         </div>
         <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4">
           {ideas.map((p) => (
-            <ProductCard key={p.slug} product={p} animated={false} sizes="(min-width: 768px) 25vw, 50vw" />
+            <ProductCard key={p.slug} product={p} animated={false} eager sizes="(min-width: 768px) 25vw, 50vw" />
           ))}
         </div>
       </div>
@@ -111,7 +111,7 @@ export function CompareView() {
               </button>
               <Link href={`/products/${p.slug}`} className="block">
                 <div className="relative aspect-square overflow-hidden rounded-3xl bg-sand">
-                  <Image src={p.image} alt={p.name} fill sizes="(min-width: 1024px) 25vw, 60vw" className="object-cover" />
+                  <Image src={p.image} alt={p.name} fill loading="eager" sizes="(min-width: 1024px) 25vw, 60vw" className="object-cover" />
                 </div>
                 <p className="mt-3 font-semibold hover:text-ember">{p.name}</p>
               </Link>

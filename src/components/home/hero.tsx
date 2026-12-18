@@ -260,7 +260,8 @@ export function Hero() {
                     i === index ? "border-bone" : "border-transparent opacity-60 hover:opacity-100"
                   }`}
                 >
-                  <Image src={s.image} alt="" fill sizes="80px" className="object-cover" />
+                  {/* Eager like the slide itself: Next.js tracks images by URL, and these share the slide's. */}
+                  <Image src={s.image} alt="" fill loading="eager" sizes="80px" className="object-cover" />
                 </button>
               ))}
             </div>

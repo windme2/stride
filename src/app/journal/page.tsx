@@ -14,7 +14,13 @@ export default async function JournalPage() {
       </PageHeader>
       <div className="container-x grid gap-x-8 gap-y-14 pb-24 md:grid-cols-3">
         {articles.map((a, i) => (
-          <ArticleCard key={a.slug} article={a} minRead={t.common.minRead(a.readMinutes)} delay={0.08 * i} />
+          <ArticleCard
+            key={a.slug}
+            article={a}
+            minRead={t.common.minRead(a.readMinutes)}
+            delay={0.08 * i}
+            eager={i < 3} // the first row of three is above the fold
+          />
         ))}
       </div>
     </>

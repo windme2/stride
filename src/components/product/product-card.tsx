@@ -19,10 +19,13 @@ export function ProductCard({
   product: p,
   sizes = "(min-width: 1280px) 20vw, (min-width: 768px) 33vw, 50vw",
   animated = true,
+  eager = false,
 }: {
   product: Product;
   sizes?: string;
   animated?: boolean;
+  /** Load the image straight away: for cards above the fold. */
+  eager?: boolean;
 }) {
   const [picking, setPicking] = useState(false);
   const href = `/products/${p.slug}`;
@@ -52,6 +55,7 @@ export function ProductCard({
             alt=""
             fill
             sizes={sizes}
+            loading={eager ? "eager" : undefined}
             className="object-cover transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-110"
           />
         </Link>

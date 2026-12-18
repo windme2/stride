@@ -114,10 +114,13 @@ export function ArticleCard({
   article: a,
   minRead,
   delay = 0,
+  eager = false,
 }: {
   article: Article;
   minRead: string;
   delay?: number;
+  /** Load the image straight away: for cards above the fold. */
+  eager?: boolean;
 }) {
   return (
     <Reveal delay={delay}>
@@ -128,6 +131,7 @@ export function ArticleCard({
             alt=""
             fill
             sizes="(min-width: 768px) 33vw, 100vw"
+            loading={eager ? "eager" : undefined}
             className="object-cover transition-transform duration-[1.2s] ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-105"
           />
           <span className="absolute top-4 left-4 rounded-full bg-bone px-3 py-1 text-xs font-semibold">{a.tag}</span>

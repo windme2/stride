@@ -288,8 +288,14 @@ function ResultsGrid({ results }: { results: Product[] }) {
     <>
       <motion.div layout className="grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 xl:grid-cols-4">
         <AnimatePresence mode="popLayout">
-          {shown.map((p) => (
-            <ProductCard key={p.slug} product={p} sizes="(min-width: 1280px) 22vw, (min-width: 768px) 30vw, 50vw" />
+          {/* The first row (up to four cards on wide screens) is above the fold. */}
+          {shown.map((p, i) => (
+            <ProductCard
+              key={p.slug}
+              product={p}
+              eager={i < 4}
+              sizes="(min-width: 1280px) 22vw, (min-width: 768px) 30vw, 50vw"
+            />
           ))}
         </AnimatePresence>
       </motion.div>

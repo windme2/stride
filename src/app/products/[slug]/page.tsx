@@ -89,13 +89,16 @@ async function Product({ params }: Pick<PageProps<"/products/[slug]">, "params">
 
         <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-7">
-            <div className="relative aspect-square overflow-hidden rounded-[2rem] bg-sand lg:sticky lg:top-28">
-              <Image src={p.image} alt={p.name} fill preload sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
-              {tag && (
-                <span className="absolute top-5 left-5 rounded-full bg-bone px-4 py-1.5 text-xs font-bold tracking-wider uppercase">
-                  {tag}
-                </span>
-              )}
+            {/* Sticky on a wrapper: a fill image needs its own parent to stay position: relative. */}
+            <div className="lg:sticky lg:top-28">
+              <div className="relative aspect-square overflow-hidden rounded-[2rem] bg-sand">
+                <Image src={p.image} alt={p.name} fill preload sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
+                {tag && (
+                  <span className="absolute top-5 left-5 rounded-full bg-bone px-4 py-1.5 text-xs font-bold tracking-wider uppercase">
+                    {tag}
+                  </span>
+                )}
+              </div>
             </div>
           </div>
 
