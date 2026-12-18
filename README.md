@@ -12,42 +12,67 @@ Stride is a demo storefront for a sneaker shop in Bangkok. It is built to feel l
 
 ## Features
 
-- On a desktop the hero is a split: the headline on the left, a carousel of featured pairs on the right with thumbnails, a progress line and a slowly turning "100% authentic" badge. Below the `lg` breakpoint the photo becomes the background of a single card, the copy sits on a dark scrim so it stays readable on any shot, and you swipe or tap the dots to change pairs.
-- A strip of shop promises runs along the top. When you switch currency the free-shipping amount rolls to the new figure without the strip ever pausing or jumping.
-- The header keeps the logo and links on the left and the tools on the right. On a desktop the magnifier sits next to the USD / THB toggle and grows leftwards into a search field, stopping before the menu. Suggestions show the photo, brand and price as you type. On phones and tablets search is a plain field under the header.
-- USD / THB toggle: every price on the page rolls digit by digit, right-most first. Bag totals roll too when you change a quantity.
+**Browse and compare**
+
+- Browse featured pairs in a responsive carousel. Search suggestions show a product photo, brand and price as you type.
 - The shop filters by category, collection, brand, price band and size, sorts five ways, and keeps everything in the URL so a filtered view can be shared. It loads twelve styles at a time.
-- Product cards slide up a size picker for quick add. On hover they also offer **Quick view** (pick colour, size and quantity in a modal without leaving the page) and **Compare**.
-- **Compare** up to three styles. A tray follows you around the site; the compare page lines them up by price, rating, colours, sizes in stock and details, and marks the best price and the top-rated pair.
-- Product pages: crossed-out sizes are sold out, and tapping one offers a back-in-stock email. Reviews come with a star breakdown you can click to filter, and you can write your own. On phones a buy bar slides up once the Add to bag button scrolls away.
+- Add a pair from the product card or open **Quick view** to choose colour, size and quantity.
+- **Compare** up to three styles side by side by price, rating, colours and sizes in stock. The comparison marks the best price and top-rated pair.
+- Filter product reviews by star rating or write your own. Sold-out sizes offer a simulated back-in-stock signup, and on phones the buy button stays within reach as you scroll.
+
+**Checkout and tracking**
+
 - The bag drawer shows how far you are from free shipping and suggests three pairs to **complete the look**. Promo codes `WELCOME10` and `FREESHIP` work.
-- Checkout opens with a choice: sign in (or one tap on "Use demo account") or carry on as a guest. Every field is optional; anything left blank is filled with sample details, and a field only complains if you type something that can't be right.
-- **Order tracking** at `/track`: five steps from placed to delivered, a courier number and an estimate. The demo squeezes the journey into about three minutes so you can watch it move.
-- Recently viewed pairs follow you onto the home page and every product page. Limited drops count down to Friday 10:00 Bangkok time with a "notify me" form. There is also a journal, an about page, a help centre with FAQs, a size chart and a contact form, and an account page with order history.
-- Footer links sit in three columns on phones so the page doesn't run on. "Reset demo data" in the footer clears everything before you show the site to someone new.
+- Check out as a guest or sign in with **Use demo account**. Blank checkout fields are filled with sample details.
+- **Order tracking** at `/track` shows five steps, a simulated courier number and an estimate. The order reaches Delivered after about three minutes.
+
+**Personalisation and help**
+
+- Switch between USD and THB. Product prices, the free-shipping amount and bag totals roll to the new amounts.
+- Save pairs to a wishlist, revisit recently viewed styles and see previous orders on the account page. Use **Reset demo data** in the footer to start fresh.
+- Limited drops count down to Friday at 10:00 Bangkok time and offer a simulated reminder. Browse the journal, FAQs, size guide and demo contact form.
 
 ![Catalog](docs/catalog.jpg)
 
-## Stack
+## Tech stack
 
-Next.js 16 (App Router, Turbopack, Cache Components), React 19, TypeScript, Tailwind CSS v4 and Motion for the animation. Headings are set in Anton and body text in Manrope. Photos come from Unsplash.
+| Area | Technology |
+| --- | --- |
+| Framework | Next.js 16 (App Router, Turbopack, Cache Components) and React 19 |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| Animation | Motion |
+| Testing | Vitest |
+| Typography | Anton for headings, Manrope for body text |
 
-The brands (Heritage, Courtside, Northway, Stride Lab) and every product name are made up. Some Unsplash photos show real shoes, logos included; they are there to make the demo look lived-in, and the site is a showcase, not a shop that sells anything.
+Photos come from Unsplash. The brands (Heritage, Courtside, Northway, Stride Lab) and every product name are fictional. Some photos show real shoes and logos.
 
-## Running it
+## Getting started
 
-Needs Node 22.12+ (the app alone runs on 20.9+, the Vitest tests need 22.12).
+This project requires Node.js 22.12 or later and pnpm. To install the pinned pnpm version, run `npm install --global pnpm@10.28.0`.
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-`npm run build && npm start` for a production build, `npm run lint` to lint, `npm test` to run the unit tests. The tests cover the money and pricing rules, the review breakdown and the tracking timeline in `src/lib/__tests__/`.
+Open [http://localhost:3000](http://localhost:3000).
 
-Most pages build as static HTML; the shop grid, product pages, journal posts and help pages are pre-rendered too. On those `[slug]` routes the page reads `params` inside a `<Suspense>` boundary with a skeleton fallback, so the route's App Shell doesn't depend on the URL and Partial Prefetching can show it instantly when you follow a link. `/help` redirects to the FAQ from `next.config.ts`. The only setting is `SITE_URL`, the site's public address (for example `SITE_URL=https://stride.example.com`), used for link previews, the sitemap and product structured data. On Vercel you can leave it out, because the project URL is used instead.
+| Command | What it does |
+| --- | --- |
+| `pnpm dev` | Start the development server |
+| `pnpm build` | Build for production |
+| `pnpm start` | Serve the production build |
+| `pnpm lint` | Lint with ESLint |
+| `pnpm test` | Test money, pricing, reviews and order tracking |
+
+### Configuration
+
+`SITE_URL` is the optional public address used for link previews and product structured data. It defaults to the Vercel production URL when available and otherwise to `http://localhost:3000`.
 
 ## Notes
+
+Most pages are pre-rendered, including the shop grid, product pages, journal posts and help pages. Dynamic slug routes read `params` inside a `<Suspense>` boundary with a skeleton fallback so Partial Prefetching can show the App Shell before the full page loads. `/help` redirects to the FAQ from `next.config.ts`.
 
 Prices are stored once, in baht. US dollars are a regional price list derived at a fixed rate and rounded to whole dollars (`src/lib/money.ts`), and shipping thresholds are set per currency (`src/lib/pricing.ts`). An order keeps the currency it was placed in, so switching to USD later doesn't rewrite a baht receipt.
 
@@ -67,7 +92,7 @@ Order tracking is simulated in `src/lib/tracking.ts`: each step is an offset in 
 
 ## Where things are
 
-- `src/app/`: one folder per route (`shop`, `products/[slug]`, `cart`, `checkout`, `track`, `compare`, `account`, `wishlist`, `journal`, `about`, `help`), plus the layout, global styles, `sitemap.ts`, `robots.ts`, `icon.svg`, `not-found.tsx` and `error.tsx`
+- `src/app/` holds the route folders, shared layout, global styles, robots rules, icon and fallback pages.
 - `src/components/home/`: the landing page sections
 - `src/components/product/`: product card, purchase panel, quick view, compare tray and buttons, reviews, recently viewed, drop countdown
 - `src/components/cart/`, `checkout/`, `account/`, `shop/`, `compare/`, `help/`: the rest of the pages' pieces
