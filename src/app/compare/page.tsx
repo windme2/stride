@@ -3,7 +3,7 @@ import { CompareView } from "@/components/compare/compare-view";
 import { PageHeader } from "@/components/ui/bits";
 import { copy as t } from "@/lib/copy";
 
-export const metadata: Metadata = { title: t.compare.pageTitle, robots: { index: false } };
+export const metadata: Metadata = { title: t.compare.pageTitle };
 
 export default function ComparePage() {
   return (

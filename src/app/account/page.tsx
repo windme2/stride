@@ -4,7 +4,7 @@ import { AccountView } from "@/components/account/account-view";
 import { PageHeader, Skeleton } from "@/components/ui/bits";
 import { copy as t } from "@/lib/copy";
 
-export const metadata: Metadata = { title: t.account.title, robots: { index: false } };
+export const metadata: Metadata = { title: t.account.title };
 
 export default async function AccountPage() {
   return (

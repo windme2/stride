@@ -2,7 +2,7 @@ import type { Copy } from "./copy";
 
 export const site = {
   name: "Stride",
-  /** Public address for link previews, sitemap and structured data. Falls back to the Vercel project URL. */
+  /** Public address for link previews and structured data. Falls back to the Vercel project URL. */
   url:
     process.env.SITE_URL ??
     (process.env.VERCEL_PROJECT_PRODUCTION_URL

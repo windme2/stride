@@ -3,7 +3,7 @@ import { WishlistView } from "@/components/account/wishlist-view";
 import { PageHeader } from "@/components/ui/bits";
 import { copy as t } from "@/lib/copy";
 
-export const metadata: Metadata = { title: t.wishlist.title, robots: { index: false } };
+export const metadata: Metadata = { title: t.wishlist.title };
 
 export default async function WishlistPage() {
   return (

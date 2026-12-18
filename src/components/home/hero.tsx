@@ -13,7 +13,6 @@ import { getProduct, reviewStats } from "@/lib/catalog";
 import { heroSlides } from "@/lib/content";
 import { ArrowRight, ArrowUpRight, Star } from "../ui/icons";
 import Link from "next/link";
-import { SplitHeading } from "../ui/reveal";
 import { copy as t } from "@/lib/copy";
 import { useCurrency } from "@/lib/currency";
 import { RollingPrice } from "../ui/rolling-price";
@@ -90,19 +89,16 @@ export function Hero() {
             <span className="h-px w-8 bg-stone max-lg:bg-bone/60" /> {t.home.heroEyebrow}
           </motion.p>
 
-          <SplitHeading
-            as="h1"
-            animateOnMount
-            delay={0.1}
-            className="font-display mt-6 text-[clamp(3.2rem,9vw,8.5rem)] leading-[0.86] uppercase max-lg:mt-4"
-            lines={[
-              t.home.heroTitle[0],
-              t.home.heroTitle[1],
-              <span key="s" className="text-outline">
-                {t.home.heroTitle[2]}
-              </span>,
-            ]}
-          />
+          <motion.h1
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, ease, delay: 0.1 }}
+            className="font-display mt-6 text-[clamp(3.2rem,9vw,8.5rem)] leading-none uppercase max-lg:mt-4"
+          >
+            <span className="block">{t.home.heroTitle[0]}</span>
+            <span className="block">{t.home.heroTitle[1]}</span>
+            <span className="text-outline block">{t.home.heroTitle[2]}</span>
+          </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 16 }}

@@ -3,7 +3,7 @@ import { CartPageView } from "@/components/cart/cart-page";
 import { PageHeader } from "@/components/ui/bits";
 import { copy as t } from "@/lib/copy";
 
-export const metadata: Metadata = { title: t.cart.pageTitle, robots: { index: false } };
+export const metadata: Metadata = { title: t.cart.pageTitle };
 
 export default async function CartPage() {
   return (

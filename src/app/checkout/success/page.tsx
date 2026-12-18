@@ -4,7 +4,7 @@ import { OrderConfirmation } from "@/components/checkout/order-details";
 import { Skeleton } from "@/components/ui/bits";
 import { copy as t } from "@/lib/copy";
 
-export const metadata: Metadata = { title: t.order.confirmed, robots: { index: false } };
+export const metadata: Metadata = { title: t.order.confirmed };
 
 export default function OrderSuccessPage() {
   return (

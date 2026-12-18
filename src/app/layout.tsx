@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `STRIDE | ${t.meta.tagline}`, template: "%s · STRIDE" },
   description: t.meta.description,
+  robots: { index: false, follow: false },
   openGraph: {
     type: "website",
     siteName: "STRIDE",
