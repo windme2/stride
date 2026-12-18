@@ -16,11 +16,8 @@ export const metadata: Metadata = {
   title: { default: `STRIDE | ${t.meta.tagline}`, template: "%s · STRIDE" },
   description: t.meta.description,
   robots: { index: false, follow: false },
-  openGraph: {
-    type: "website",
-    siteName: "STRIDE",
-    images: [{ url: "/images/hero-street.jpg", alt: "STRIDE sneakers" }],
-  },
+  // Share images come from opengraph-image.tsx files, as JPEG: chat apps such as LINE don't preview WebP.
+  openGraph: { type: "website", siteName: "STRIDE" },
   twitter: { card: "summary_large_image" },
 };
 

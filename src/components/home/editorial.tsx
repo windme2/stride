@@ -50,7 +50,7 @@ export async function Culture() {
         <Reveal className="lg:col-span-7" delay={0.1}>
           <Link href="/about" className="group relative block h-full min-h-[480px] overflow-hidden rounded-[2rem]">
             <Image
-              src="/images/culture-steps.jpg"
+              src="/images/culture-steps.webp"
               alt={t.home.cultureImageAlt}
               fill
               sizes="(min-width: 1024px) 58vw, 100vw"

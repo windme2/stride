@@ -27,7 +27,7 @@ export default async function AboutPage() {
 
       <div className="container-x">
         <div className="relative aspect-[16/8] overflow-hidden rounded-[2rem] bg-sand">
-          <Image src="/images/culture-steps.jpg" alt={t.home.cultureImageAlt} fill preload sizes="100vw" className="object-cover" />
+          <Image src="/images/culture-steps.webp" alt={t.home.cultureImageAlt} fill preload sizes="100vw" className="object-cover" />
         </div>
 
         <div className="mt-16 grid grid-cols-3 divide-x divide-ink/10 border-y border-ink/10">

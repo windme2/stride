@@ -79,7 +79,7 @@ export function About() {
         <div ref={ref} className="relative aspect-[4/5] overflow-hidden rounded-[2rem] lg:col-span-5">
           <motion.div style={{ y }} className="absolute inset-[-12%_0]">
             <Image
-              src="/images/about-pair.jpg"
+              src="/images/about-pair.webp"
               alt={t.home.aboutImageAlt}
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"

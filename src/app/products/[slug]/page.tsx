@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps<"/products/[slug]">
   return {
     title: p.name,
     description: p.description,
-    openGraph: { title: p.name, description: p.description, images: [p.image] },
+    openGraph: { title: p.name, description: p.description },
   };
 }
 

@@ -188,7 +188,7 @@ export function Hero() {
                   key={src}
                   className="relative size-11 overflow-hidden rounded-full border-2 border-bone"
                 >
-                  <Image src={`/images/${src}.jpg`} alt="" fill sizes="44px" className="object-cover" />
+                  <Image src={`/images/${src}.webp`} alt="" fill sizes="44px" className="object-cover" />
                 </div>
               ))}
             </div>

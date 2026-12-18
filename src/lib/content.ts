@@ -1,11 +1,11 @@
 import type { Category } from "./catalog";
 
 export const heroSlides = [
-  { id: "street", eyebrow: "Everyday Runner", productSlug: "stride-mesh-low", image: "/images/hero-street.jpg" },
-  { id: "court", eyebrow: "Court Classic", productSlug: "retro-high-varsity", image: "/images/hero-court-high.jpg" },
-  { id: "black", eyebrow: "Triple Black", productSlug: "classic-low-utility", image: "/images/hero-classic-black.jpg" },
-  { id: "baseline", eyebrow: "Clean Court", productSlug: "baseline-court", image: "/images/hero-court-white.jpg" },
-  { id: "skate", eyebrow: "Skate Staple", productSlug: "halfpipe-classic-black", image: "/images/hero-skate-sand.jpg" },
+  { id: "street", eyebrow: "Everyday Runner", productSlug: "stride-mesh-low", image: "/images/hero-street.webp" },
+  { id: "court", eyebrow: "Court Classic", productSlug: "retro-high-varsity", image: "/images/hero-court-high.webp" },
+  { id: "black", eyebrow: "Triple Black", productSlug: "classic-low-utility", image: "/images/hero-classic-black.webp" },
+  { id: "baseline", eyebrow: "Clean Court", productSlug: "baseline-court", image: "/images/hero-court-white.webp" },
+  { id: "skate", eyebrow: "Skate Staple", productSlug: "halfpipe-classic-black", image: "/images/hero-skate-sand.webp" },
 ];
 
 /** Brand-level marketing stats (whole business, not this demo catalogue). */
@@ -16,13 +16,13 @@ export const storeStats = [
 ];
 
 export const collections: { category: Category; subtitle: string; image: string }[] = [
-  { category: "Lifestyle", subtitle: "Built for the streets", image: "/images/cat-lifestyle.jpg" },
-  { category: "Running", subtitle: "Every kilometre counts", image: "/images/cat-running.jpg" },
-  { category: "Basketball", subtitle: "Own the court", image: "/images/cat-basketball.jpg" },
-  { category: "Court", subtitle: "Timeless silhouettes", image: "/images/cat-court.jpg" },
-  { category: "Skate", subtitle: "Grip, flick, repeat", image: "/images/p-halfpipe-burgundy.jpg" },
-  { category: "Training", subtitle: "Every rep, every set", image: "/images/journal-train.jpg" },
-  { category: "Outdoor", subtitle: "City to trail", image: "/images/p-workwear-duck.jpg" },
+  { category: "Lifestyle", subtitle: "Built for the streets", image: "/images/cat-lifestyle.webp" },
+  { category: "Running", subtitle: "Every kilometre counts", image: "/images/cat-running.webp" },
+  { category: "Basketball", subtitle: "Own the court", image: "/images/cat-basketball.webp" },
+  { category: "Court", subtitle: "Timeless silhouettes", image: "/images/cat-court.webp" },
+  { category: "Skate", subtitle: "Grip, flick, repeat", image: "/images/p-halfpipe-burgundy.webp" },
+  { category: "Training", subtitle: "Every rep, every set", image: "/images/journal-train.webp" },
+  { category: "Outdoor", subtitle: "City to trail", image: "/images/p-workwear-duck.webp" },
 ];
 
 export const testimonials = [
@@ -72,7 +72,7 @@ export const articles: Article[] = [
     tag: "Running",
     title: "Your first 10K: picking a shoe that goes the distance",
     excerpt: "Cushioning, drop and fit: the three things that matter most when you're stepping up from 5K.",
-    image: "/images/journal-run.jpg",
+    image: "/images/journal-run.webp",
     readMinutes: 5,
     relatedCategory: "Running",
     body: [
@@ -89,7 +89,7 @@ export const articles: Article[] = [
     tag: "Training",
     title: "Flat soles vs. foam: what to lift in",
     excerpt: "Why the softest shoe in your rotation might be the worst one for squat day.",
-    image: "/images/journal-train.jpg",
+    image: "/images/journal-train.webp",
     readMinutes: 4,
     relatedCategory: "Training",
     body: [
@@ -105,7 +105,7 @@ export const articles: Article[] = [
     tag: "Style Guide",
     title: "Why the high-top never really left",
     excerpt: "From the court to the stage to the street: a short history of the silhouette that keeps coming back.",
-    image: "/images/journal-canvas-hi.jpg",
+    image: "/images/journal-canvas-hi.webp",
     readMinutes: 6,
     relatedCategory: "Skate",
     body: [
